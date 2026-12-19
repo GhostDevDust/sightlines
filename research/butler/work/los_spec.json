@@ -1,0 +1,19 @@
+{"ground_at": {
+  "podium (TF Fig7 TRUMP)": [586726.1, 4523393.7],
+  "HSGAC stage rect centre": [586743.1, 4523407.0],
+  "north bleacher centre": [586738.0, 4523413.0],
+  "center bleacher centre": [586740.6, 4523387.9],
+  "south bleacher (victims)": [586723.2, 4523369.6],
+  "Building 6 south of SW corner": [586737.5, 4523509.0],
+  "Barn 16 west end outside": [586774.0, 4523406.0],
+  "Barn 14 west end outside": [586758.0, 4523362.0],
+  "fence jog (PSP rammed)": [586728.0, 4523430.0],
+  "gate (TF Fig7)": [586770.0, 4523488.0]
+ },
+ "lines": {
+  "Crooks(ridge,prone)->podium head": [[586768.5, 4523528.0, 411.93], [586726.1, 4523393.7, 413.3], 0.75],
+  "H1(barn14 ridge W end)->Crooks head": [[586766.8, 4523359.5, 413.79], [586768.5, 4523528.5, 411.93], 0.75],
+  "H2(barn16 ridge W end)->Crooks head": [[586783.5, 4523404.5, 414.55], [586768.5, 4523528.5, 411.93], 0.75],
+  "Local snipers window->Crooks": [[586724.0, 4523539.0, 411.5], [586768.5, 4523528.5, 411.93], 0.5]
+ }
+}

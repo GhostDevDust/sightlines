@@ -1,0 +1,1932 @@
+{
+ "case": "butler-2024-07-13",
+ "built": "2026-12-17",
+ "frame": {
+  "horizontal": "lat/lon: NAD83(2011) geographic (EPSG:6318). utm_e/utm_n: NAD83(2011) / UTM zone 17N (EPSG:6346), metres - the frame of the USGS lidar. OSM and the lidar agree to ~0.5 m here. True WGS84 (G2139) differs from NAD83(2011) by about 1-1.5 m; ignore unless mixing with GNSS/ITRF data.",
+  "vertical": "elev_m / ground_elev_m: NAVD88 orthometric height, metres (GEOID12B), as in the lidar. height_m = elev_m - ground_elev_m.",
+  "local_xy": "local_xy = (utm_e - 586700, utm_n - 4523400) metres, x = grid east, y = grid north; grid north is 0.67 deg east of true north here (true azimuth = grid azimuth + 0.67 deg).",
+  "scale": "UTM point scale here 0.99969 (+ elevation factor 1.00006): grid distances are ~0.025% shorter than ground distances (4 cm per 150 m) - negligible."
+ },
+ "status_legend": {
+  "documented": "stated in an official record",
+  "reported": "news reporting only",
+  "measured": "measured from lidar/OSM data",
+  "derived": "computed from documented material (e.g. a marker in an official figure, georeferenced)",
+  "estimated": "my inference; reasoning in the note"
+ },
+ "items": [
+  {
+   "id": "marker_crooks_0",
+   "name": "Crooks marker: HSGAC p.23 \"C\" (position from which Crooks fired)",
+   "category": "marker",
+   "lat": 40.8582309,
+   "lon": -79.9704925,
+   "utm_e": 586769.1,
+   "utm_n": 4523529.54,
+   "local_xy": [
+    69.1,
+    129.54
+   ],
+   "ground_elev_m": 406.8,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 map",
+   "method": "marker pixel -> affine georeference of the figure (see geo/georef)",
+   "uncertainty_m": 3.0,
+   "note": "-2.0 m from the lidar ridge line (negative = north of ridge)"
+  },
+  {
+   "id": "marker_crooks_1",
+   "name": "Crooks marker: TF Fig. 7 \"Crooks at time of death\" pin tip",
+   "category": "marker",
+   "lat": 40.8582256,
+   "lon": -79.9705259,
+   "utm_e": 586766.29,
+   "utm_n": 4523528.92,
+   "local_xy": [
+    66.29,
+    128.92
+   ],
+   "ground_elev_m": 406.81,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "marker pixel -> affine georeference of the figure (see geo/georef)",
+   "uncertainty_m": 3.0,
+   "note": "-1.5 m from the lidar ridge line (negative = north of ridge)"
+  },
+  {
+   "id": "marker_crooks_2",
+   "name": "Crooks marker: TF Fig. 7 line-of-fire origin",
+   "category": "marker",
+   "lat": 40.858218,
+   "lon": -79.9704961,
+   "utm_e": 586768.81,
+   "utm_n": 4523528.1,
+   "local_xy": [
+    68.81,
+    128.1
+   ],
+   "ground_elev_m": 406.81,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "marker pixel -> affine georeference of the figure (see geo/georef)",
+   "uncertainty_m": 3.0,
+   "note": "-0.5 m from the lidar ridge line (negative = north of ridge)"
+  },
+  {
+   "id": "marker_crooks_3",
+   "name": "Crooks marker: TF Fig. 6 (Beaver ESU map) \"Suspect down\"",
+   "category": "marker",
+   "lat": 40.8582506,
+   "lon": -79.9704821,
+   "utm_e": 586769.95,
+   "utm_n": 4523531.74,
+   "local_xy": [
+    69.95,
+    131.74
+   ],
+   "ground_elev_m": 406.8,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 6 p.44",
+   "method": "marker pixel -> affine georeference of the figure (see geo/georef)",
+   "uncertainty_m": 3.0,
+   "note": "-4.1 m from the lidar ridge line (negative = north of ridge)"
+  },
+  {
+   "id": "crooks_firing",
+   "name": "Crooks firing position, shots 1-8 (eye/muzzle at the ridge)",
+   "category": "shooter",
+   "lat": 40.8582157,
+   "lon": -79.9704994,
+   "utm_e": 586768.53,
+   "utm_n": 4523527.84,
+   "local_xy": [
+    68.53,
+    127.84
+   ],
+   "ground_elev_m": 406.81,
+   "elev_m": 411.88,
+   "height_m": 5.07,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 & p.29 (\"eastern side of that roof\"), p.57 (\"roof peak closest to the stage\"); House Task Force final report (5 Dec 2024) p.45 (\"low profile on the peak\"), Fig. 6, Fig. 7; IRP App. B (\"southernmost component ... right of center\"); lidar ridge",
+   "method": "E = mean of the four map markers; N = lidar ridge line of Building 6 at that E, +0.3 m north (head and shoulders at the peak, body on the north slope)",
+   "uncertainty_m": {
+    "E": 3.0,
+    "N": 1.0,
+    "z": 0.2
+   },
+   "note": "Prone on the north (back) slope with head and shoulders at the ridge; H1 saw only \"his head and the tops of his shoulders\" above the peak line (HSGAC H1 interview exhibit). Roof surface at ridge 411.63 m."
+  },
+  {
+   "id": "crooks_death",
+   "name": "Crooks at death (after backing off the ridge)",
+   "category": "shooter",
+   "lat": 40.8582292,
+   "lon": -79.9704992,
+   "utm_e": 586768.53,
+   "utm_n": 4523529.34,
+   "local_xy": [
+    68.53,
+    129.34
+   ],
+   "ground_elev_m": 406.8,
+   "elev_m": 411.71,
+   "height_m": 4.91,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) H. Rept. 118-873 Higgins views p.213, p.230, p.236 (\"several feet back from the actual peak\"; casings \"several feet higher on the roof\" than the body); TF Fig. 7 death pin",
+   "method": "firing position moved ~1.5 m down the 4.5 deg north slope",
+   "uncertainty_m": {
+    "E": 3.0,
+    "N": 1.5,
+    "z": 0.2
+   },
+   "note": "Body prone on the north slope; roof surface ~411.5 m here."
+  },
+  {
+   "id": "crooks_photographed",
+   "name": "Crooks when photographed by a local sniper (before climbing)",
+   "category": "shooter",
+   "lat": 40.8580483,
+   "lon": -79.9708702,
+   "utm_e": 586737.5,
+   "utm_n": 4523508.9,
+   "local_xy": [
+    37.5,
+    108.9
+   ],
+   "ground_elev_m": 406.87,
+   "height_m": 0.0,
+   "elev_m": 406.87,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"Crooks (at time photos taken of him)\")",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "On the ground just south of the SW corner of Building 6."
+  },
+  {
+   "id": "crooks_first_spotted",
+   "name": "Crooks first spotted (Beaver ESU map)",
+   "category": "shooter",
+   "lat": 40.8583101,
+   "lon": -79.9711338,
+   "utm_e": 586714.94,
+   "utm_n": 4523537.7,
+   "local_xy": [
+    14.94,
+    137.7
+   ],
+   "ground_elev_m": 408.19,
+   "height_m": 0.0,
+   "elev_m": 408.19,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 1 p.26 / Fig. 6 p.44 (created by Beaver ESU)",
+   "method": "figure dot georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "Outside the west end of the two-storey section, by the snipers' windows."
+  },
+  {
+   "id": "crooks_last_known",
+   "name": "Last known position of Crooks before the climb (Beaver ESU map)",
+   "category": "shooter",
+   "lat": 40.8585539,
+   "lon": -79.9710864,
+   "utm_e": 586718.62,
+   "utm_n": 4523564.81,
+   "local_xy": [
+    18.62,
+    164.81
+   ],
+   "ground_elev_m": 407.01,
+   "height_m": 0.0,
+   "elev_m": 407.01,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 6 p.44",
+   "method": "figure dot georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "Beaver ESU map; arrow shows him heading north into the courtyard."
+  },
+  {
+   "id": "crooks_bike_backpack",
+   "name": "Bicycle and backpack (Beaver ESU map)",
+   "category": "evidence",
+   "lat": 40.8588395,
+   "lon": -79.9715625,
+   "utm_e": 586678.11,
+   "utm_n": 4523596.04,
+   "local_xy": [
+    -21.89,
+    196.04
+   ],
+   "ground_elev_m": 406.49,
+   "height_m": 0.0,
+   "elev_m": 406.49,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 6 p.44",
+   "method": "figure dot georeferenced",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "crooks_ac_climb",
+   "name": "A/C unit where Crooks climbed onto the roof (north end of complex)",
+   "category": "shooter",
+   "lat": 40.8589186,
+   "lon": -79.9708146,
+   "utm_e": 586741.04,
+   "utm_n": 4523605.56,
+   "local_xy": [
+    41.04,
+    205.56
+   ],
+   "ground_elev_m": 406.49,
+   "height_m": 0.0,
+   "elev_m": 406.49,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 map \"AC\", p.80 (\"climbed up an air conditioning unit onto a roof on the north end\"); House Task Force final report (5 Dec 2024) p.37 (\"via A/C units in an alcove\", ~18:05); IRP p.ix (\"air conditioner enclosure in an interior courtyard\")",
+   "method": "committee marker georeferenced",
+   "uncertainty_m": 5.0,
+   "note": "Climb ~18:05-18:06 (sources differ by a minute)."
+  },
+  {
+   "id": "crooks_roof_route",
+   "name": "Crooks route across the roofs (committee drawing)",
+   "category": "shooter",
+   "lat": 40.8589781,
+   "lon": -79.9707479,
+   "utm_e": 586746.59,
+   "utm_n": 4523612.23,
+   "local_xy": [
+    46.59,
+    212.23
+   ],
+   "ground_elev_m": 406.34,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 red arrow (\"likely route\"), fn. 87",
+   "method": "red arrow traced and georeferenced",
+   "uncertainty_m": 5.0,
+   "note": "Polyline from the A/C unit east, then south across Building 2/3 roofs onto Building 6; crossed 18:05-18:08.",
+   "polyline_latlon": [
+    [
+     40.8589781,
+     -79.9707479
+    ],
+    [
+     40.8589894,
+     -79.9705973
+    ],
+    [
+     40.8589144,
+     -79.9705076
+    ],
+    [
+     40.8587799,
+     -79.9704787
+    ],
+    [
+     40.8585551,
+     -79.9704686
+    ],
+    [
+     40.8583077,
+     -79.9704707
+    ]
+   ]
+  },
+  {
+   "id": "local_sniper_post_A",
+   "name": "Local sniper post A (west), 2nd-floor south windows",
+   "category": "local_sniper",
+   "lat": 40.8583326,
+   "lon": -79.9710757,
+   "utm_e": 586719.81,
+   "utm_n": 4523540.25,
+   "local_xy": [
+    19.81,
+    140.25
+   ],
+   "ground_elev_m": 408.13,
+   "height_m": 5.0,
+   "elev_m": 413.13,
+   "status": "derived",
+   "source": "HSGAC p.23 \"LS\"; TF Fig. 7 west \"Butler Sniper\" pin; TF Fig. 6 BCESU square; IRP p.iii (\"behind second floor windows\"); House Task Force final report (5 Dec 2024) p.56; HSGAC p.26 (rifles 6-7 ft back from the windows)",
+   "method": "mean of georeferenced markers",
+   "uncertainty_m": 3.0,
+   "note": "Inside the two-storey section (OSM way 1301891124) by its south wall. Floor height not in the record: second floor estimated ~4 m above ground (roof 7.5-7.8 m), so eye ~5 m +/- 1 m. Rifles 1.8-2.1 m back from the glass. Fig. 6 labels west=Beaver, east=Butler; the IRP planning map has them the other way round."
+  },
+  {
+   "id": "local_sniper_post_B",
+   "name": "Local sniper post B (east), 2nd-floor south windows",
+   "category": "local_sniper",
+   "lat": 40.8583432,
+   "lon": -79.9709635,
+   "utm_e": 586729.25,
+   "utm_n": 4523541.54,
+   "local_xy": [
+    29.25,
+    141.54
+   ],
+   "ground_elev_m": 406.76,
+   "height_m": 5.0,
+   "elev_m": 411.76,
+   "status": "derived",
+   "source": "TF Fig. 7 east \"Butler Sniper\" pin; TF Fig. 6 \"Butler Co. Sniper\" triangle; IRP p.iii (\"behind second floor windows\"); House Task Force final report (5 Dec 2024) p.56; HSGAC p.26 (rifles 6-7 ft back from the windows)",
+   "method": "mean of georeferenced markers",
+   "uncertainty_m": 3.0,
+   "note": "Inside the two-storey section (OSM way 1301891124) by its south wall. Floor height not in the record: second floor estimated ~4 m above ground (roof 7.5-7.8 m), so eye ~5 m +/- 1 m. Rifles 1.8-2.1 m back from the glass. Fig. 6 labels west=Beaver, east=Butler; the IRP planning map has them the other way round."
+  },
+  {
+   "id": "ladder_main_post_incident",
+   "name": "Main ladder to roof (placed by police AFTER the shooting)",
+   "category": "ladder",
+   "lat": 40.8583383,
+   "lon": -79.9704318,
+   "utm_e": 586774.07,
+   "utm_n": 4523541.52,
+   "local_xy": [
+    74.07,
+    141.52
+   ],
+   "ground_elev_m": 406.86,
+   "height_m": 0.0,
+   "elev_m": 406.86,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 6 p.44 (\"Main Ladder to Roof after incident\"); Interim report p.46 (ladder \"placed by local law enforcement ... after shots were fired\")",
+   "method": "figure square georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "At the north-east corner of Building 6 where it meets Building 3. Crooks did NOT use a ladder; his 5.5-ft ladder was left in Bethel Park (~50 mi away)."
+  },
+  {
+   "id": "ladder_black_tactical",
+   "name": "Black tactical ladder, medic entrance (post-incident)",
+   "category": "ladder",
+   "lat": 40.8585603,
+   "lon": -79.9703642,
+   "utm_e": 586779.48,
+   "utm_n": 4523566.24,
+   "local_xy": [
+    79.48,
+    166.24
+   ],
+   "ground_elev_m": 406.87,
+   "height_m": 0.0,
+   "elev_m": 406.87,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 6 p.44",
+   "method": "figure square georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "East facade of Building 3/2."
+  },
+  {
+   "id": "cs_H1",
+   "name": "USSS counter-sniper team Hercules 1 (fired the fatal shot) - south barn ridge, west end",
+   "category": "counter_sniper",
+   "lat": 40.8566999,
+   "lon": -79.9705435,
+   "utm_e": 586766.8,
+   "utm_n": 4523359.54,
+   "local_xy": [
+    66.8,
+    -40.46
+   ],
+   "ground_elev_m": 407.25,
+   "elev_m": 413.75,
+   "height_m": 6.5,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 \"H1\", p.51, p.54; HSGAC CS team-leader interview pp.109-110 (\"end of the barn, closest to the stage\", \"crown of the roof\", \"tripod was on the center of the [roof], the peak\"); House Task Force final report (5 Dec 2024) Fig. 7, p.62, p.142; IRP App. B",
+   "method": "mean of two georeferenced markers projected onto the lidar ridge of barn 14",
+   "uncertainty_m": {
+    "along_ridge": 5.0,
+    "across": 1.0,
+    "z": 0.3
+   },
+   "note": "Barn 14 (OSM way 1301199949, tagged stable, ref 14). Ridge 413.1-413.2 m (6.2-6.3 m above ground), pitch ~13 deg. Team stood on the south slope facing north with the tripod on the peak; the shooter fired kneeling at the tripod. Bore height ~0.6 m above the ridge (estimate)."
+  },
+  {
+   "id": "cs_H2",
+   "name": "USSS counter-sniper team Hercules 2 - north barn ridge, west end",
+   "category": "counter_sniper",
+   "lat": 40.8571052,
+   "lon": -79.9703384,
+   "utm_e": 586783.55,
+   "utm_n": 4523404.73,
+   "local_xy": [
+    83.55,
+    4.73
+   ],
+   "ground_elev_m": 407.26,
+   "elev_m": 414.5,
+   "height_m": 7.24,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 \"H2\", p.51, p.54; House Task Force final report (5 Dec 2024) Fig. 7, p.60 (Team 2 view of the eastern roof blocked by a tree), Fig. 11 p.61; HSGAC CS team-leader interview p.109 (\"inside slope of the north-most barn\"); H. Rept. 118-873 p.212, 214 (\"Building 16, the northernmost barn\")",
+   "method": "mean of two georeferenced markers projected onto the lidar ridge of barn 16",
+   "uncertainty_m": {
+    "along_ridge": 5.0,
+    "across": 1.0,
+    "z": 0.3
+   },
+   "note": "Barn 16 (OSM way 1301199951, ref 16). Ridge ~413.9 m (6.9-7.1 m above ground). Worked on the south (\"inside\") slope; bore height ~0.6 m above the ridge (estimate)."
+  },
+  {
+   "id": "esu_operator_shot9",
+   "name": "Butler ESU SWAT/CAT operator when he fired shot 9",
+   "category": "local_officer",
+   "lat": 40.857201,
+   "lon": -79.9705771,
+   "utm_e": 586763.31,
+   "utm_n": 4523415.13,
+   "local_xy": [
+    63.31,
+    15.13
+   ],
+   "ground_elev_m": 407.28,
+   "height_m": 1.5,
+   "elev_m": 408.78,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 (\"Butler ESU [redacted] at time of shooting towards Crooks\"), p.144 (\"near the North Barn\"); H. Rept. 118-873 p.214 (\"roughly fifty feet in front of Building 16\", \"approximately 115 yards\"); HSGAC p.84",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": "Standing on the ground; ~17 m (56 ft) west of barn 16's west gable."
+  },
+  {
+   "id": "esu_operator_observing",
+   "name": "Butler ESU operator when he first observed Crooks on the AGR roof",
+   "category": "local_officer",
+   "lat": 40.8572495,
+   "lon": -79.9703372,
+   "utm_e": 586783.46,
+   "utm_n": 4523420.75,
+   "local_xy": [
+    83.46,
+    20.75
+   ],
+   "ground_elev_m": 406.76,
+   "height_m": 1.5,
+   "elev_m": 408.26,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 (\"Butler ESU [redacted] at time of observing Crooks at AGR building\")",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": "At the north-west corner of barn 16."
+  },
+  {
+   "id": "le_sheriff_deputy",
+   "name": "Butler County sheriff deputy post (between the fences)",
+   "category": "law_enforcement",
+   "lat": 40.8578101,
+   "lon": -79.9713412,
+   "utm_e": 586698.11,
+   "utm_n": 4523481.99,
+   "local_xy": [
+    -1.89,
+    81.99
+   ],
+   "ground_elev_m": 409.04,
+   "height_m": 0.0,
+   "elev_m": 409.04,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "le_state_trooper",
+   "name": "PA State Police trooper post (between the fences)",
+   "category": "law_enforcement",
+   "lat": 40.8577083,
+   "lon": -79.9709775,
+   "utm_e": 586728.9,
+   "utm_n": 4523471.04,
+   "local_xy": [
+    28.9,
+    71.04
+   ],
+   "ground_elev_m": 408.29,
+   "height_m": 0.0,
+   "elev_m": 408.29,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "psp_car_camera",
+   "name": "State trooper car whose camera captured Crooks (parked once he was known to be on the roof)",
+   "category": "law_enforcement",
+   "lat": 40.8583448,
+   "lon": -79.9702348,
+   "utm_e": 586790.67,
+   "utm_n": 4523542.44,
+   "local_xy": [
+    90.67,
+    142.44
+   ],
+   "ground_elev_m": 405.67,
+   "height_m": 1.0,
+   "elev_m": 406.67,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": "AGR east parking lot."
+  },
+  {
+   "id": "gate_le_agr",
+   "name": "Gate used by law enforcement to access the AGR building (outer fence)",
+   "category": "perimeter",
+   "lat": 40.8578511,
+   "lon": -79.9704827,
+   "utm_e": 586770.41,
+   "utm_n": 4523487.39,
+   "local_xy": [
+    70.41,
+    87.39
+   ],
+   "ground_elev_m": 407.04,
+   "height_m": 0.0,
+   "elev_m": 407.04,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49",
+   "method": "figure pin tip georeferenced; OSM outer fence way 1302551620 has a vertex 3.5 m away",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "fence_rammed_psp",
+   "name": "Inner-fence corner rammed by PSP vehicle after the shooting",
+   "category": "perimeter",
+   "lat": 40.857429,
+   "lon": -79.9709126,
+   "utm_e": 586734.73,
+   "utm_n": 4523440.11,
+   "local_xy": [
+    34.73,
+    40.11
+   ],
+   "ground_elev_m": 407.94,
+   "height_m": 0.0,
+   "elev_m": 407.94,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"Fence that PSP rammed after shooting\")",
+   "method": "figure pin tip georeferenced; coincides with the jog of OSM inner fence way 642237335",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "podium_trump",
+   "name": "Podium - Trump speaking position",
+   "category": "stage",
+   "lat": 40.857012,
+   "lon": -79.9710213,
+   "utm_e": 586726.11,
+   "utm_n": 4523393.71,
+   "local_xy": [
+    26.11,
+    -6.29
+   ],
+   "ground_elev_m": 407.24,
+   "height_m": 0.0,
+   "elev_m": 407.24,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"TRUMP\" pin on the post-event drone photo); checked against DHS OIG-26-13 Fig. 17 p.33 (3-D model, 155 yd roof-to-Trump), IRP p.11 fn.35 (Crooks at ~3 o'clock) and HSGAC CS interviews (H2 at 5, H1 at 7 o'clock)",
+   "method": "figure pin tip georeferenced (drone inset registered to within ~0.5 m of the base image along the stage-side path)",
+   "uncertainty_m": 3.0,
+   "note": "Stage deck height is not in any opened source: elev_m here is the ground under the stage. Trump's head ~ ground + deck + ~1.8 m.",
+   "facing_true_deg": 291,
+   "facing_note": "Faced WNW (~290 deg grid, ~291 deg true, +/-10): normal to the centre bleacher rows (rows run 020-200 deg grid in the TF drone photo) and to the long side of the HSGAC stage marking (bearing 019 deg); IRP: crowd \"extending outward to the northwest\"; USSS site diagram 12 o'clock toward the NW. Estimated."
+  },
+  {
+   "id": "stage_area_hsgac",
+   "name": "Stage area as marked by the Senate committee (\"S\")",
+   "category": "stage",
+   "lat": 40.85713,
+   "lon": -79.9708178,
+   "utm_e": 586743.11,
+   "utm_n": 4523407.01,
+   "local_xy": [
+    43.11,
+    7.01
+   ],
+   "ground_elev_m": 407.61,
+   "height_m": 0.0,
+   "elev_m": 407.61,
+   "status": "derived",
+   "source": "Senate HSGAC bipartisan report (Sept 2024) p.23 map (\"S: stage\")",
+   "method": "yellow rectangle corners georeferenced",
+   "uncertainty_m": 5.0,
+   "note": "Schematic marking about 22 x 35 m with its long side at 019 deg grid; covers stage plus the risers/bleachers behind it. Not a survey of the stage deck.",
+   "polygon_latlon": [
+    [
+     40.8573119,
+     -79.9708678
+    ],
+    [
+     40.8572483,
+     -79.9706199
+    ],
+    [
+     40.856948,
+     -79.9707625
+    ],
+    [
+     40.8570115,
+     -79.9710209
+    ]
+   ]
+  },
+  {
+   "id": "bleacher_north",
+   "name": "North (\"right\") bleacher - Comperatore",
+   "category": "bleacher",
+   "lat": 40.8571619,
+   "lon": -79.970849,
+   "utm_e": 586740.44,
+   "utm_n": 4523410.52,
+   "local_xy": [
+    40.44,
+    10.52
+   ],
+   "ground_elev_m": 407.64,
+   "height_m": 0.0,
+   "elev_m": 407.64,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 drone-photo inset",
+   "method": "white bleacher outline in the drone inset, georeferenced (perspective photo)",
+   "uncertainty_m": 3.0,
+   "note": "About 13 x 6.5 m, long axis ~155 deg true, faces WSW toward the stage; a jumbotron trailer stood behind (east of) it.",
+   "polygon_latlon": [
+    [
+     40.8572369,
+     -79.970852
+    ],
+    [
+     40.8571307,
+     -79.9707891
+    ],
+    [
+     40.8570886,
+     -79.9708517
+    ],
+    [
+     40.8571916,
+     -79.9709033
+    ]
+   ]
+  },
+  {
+   "id": "bleacher_center",
+   "name": "Centre bleacher behind the stage",
+   "category": "bleacher",
+   "lat": 40.8569579,
+   "lon": -79.9708502,
+   "utm_e": 586740.61,
+   "utm_n": 4523387.88,
+   "local_xy": [
+    40.61,
+    -12.12
+   ],
+   "ground_elev_m": 407.35,
+   "height_m": 0.0,
+   "elev_m": 407.35,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 drone-photo inset; OIG-26-13 Fig. 17 (3-D model)",
+   "method": "white bleacher outline in the drone inset, georeferenced",
+   "uncertainty_m": 3.0,
+   "note": "About 13 x 10 m; rows run ~020-200 deg grid, i.e. it faces WNW like the podium.",
+   "polygon_latlon": [
+    [
+     40.8570271,
+     -79.9708805
+    ],
+    [
+     40.8570026,
+     -79.9707619
+    ],
+    [
+     40.8568863,
+     -79.9708221
+    ],
+    [
+     40.8569157,
+     -79.9709363
+    ]
+   ]
+  },
+  {
+   "id": "bleacher_south",
+   "name": "South bleacher - Dutch and Copenhaver (approx. centre)",
+   "category": "bleacher",
+   "lat": 40.8568281,
+   "lon": -79.9710334,
+   "utm_e": 586725.33,
+   "utm_n": 4523373.28,
+   "local_xy": [
+    25.33,
+    -26.72
+   ],
+   "ground_elev_m": 406.7,
+   "height_m": 0.0,
+   "elev_m": 406.7,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 drone-photo inset",
+   "method": "centre of the partly hidden white bleacher in the drone inset",
+   "uncertainty_m": 5.0,
+   "note": "Outline mostly covered by labels in the figure; only its centre is usable."
+  },
+  {
+   "id": "victim_comperatore",
+   "name": "Corey Comperatore when struck (killed)",
+   "category": "victim",
+   "lat": 40.857234,
+   "lon": -79.9708965,
+   "utm_e": 586736.34,
+   "utm_n": 4523418.47,
+   "local_xy": [
+    36.34,
+    18.47
+   ],
+   "ground_elev_m": 407.75,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"Corey Comperatore when struck by Crooks\"); p.129 (no impact in his bleacher area)",
+   "method": "figure pin tip georeferenced (pin partly hidden by lines)",
+   "uncertainty_m": 4.0,
+   "note": "North end of the north bleacher; he was standing (TF p.129)."
+  },
+  {
+   "id": "victim_surviving_1",
+   "name": "Surviving victim 1 when struck",
+   "category": "victim",
+   "lat": 40.8567983,
+   "lon": -79.9710443,
+   "utm_e": 586724.45,
+   "utm_n": 4523369.96,
+   "local_xy": [
+    24.45,
+    -30.04
+   ],
+   "ground_elev_m": 406.64,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"Surviving victim 1\")",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": "Dutch and Copenhaver were in the top row of the south bleacher (NYT via news report); the TF figure does not say which pin is which man."
+  },
+  {
+   "id": "victim_surviving_2",
+   "name": "Surviving victim 2 when struck",
+   "category": "victim",
+   "lat": 40.8567916,
+   "lon": -79.9710756,
+   "utm_e": 586721.82,
+   "utm_n": 4523369.19,
+   "local_xy": [
+    21.82,
+    -30.81
+   ],
+   "ground_elev_m": 406.61,
+   "status": "derived",
+   "source": "House Task Force final report (5 Dec 2024) Fig. 7 p.49 (\"Surviving victim 2\")",
+   "method": "figure pin tip georeferenced",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "jumbotron_trailer_T5",
+   "name": "Jumbotron screen trailer behind the north bleacher (FBI trajectory T5 hit its vinyl cover)",
+   "category": "impact",
+   "lat": 40.8571865,
+   "lon": -79.9707444,
+   "utm_e": 586749.22,
+   "utm_n": 4523413.36,
+   "local_xy": [
+    49.22,
+    13.36
+   ],
+   "ground_elev_m": 407.56,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) p.126 (T5/T6); Fig. 7 drone inset",
+   "method": "dark trailer in the drone inset, georeferenced",
+   "uncertainty_m": 4.0,
+   "note": ""
+  },
+  {
+   "id": "green_warehouse_T6",
+   "name": "Green warehouse south of the stage (FBI trajectory T6 hit its barn door)",
+   "category": "impact",
+   "lat": 40.8556281,
+   "lon": -79.9716037,
+   "utm_e": 586678.83,
+   "utm_n": 4523239.51,
+   "local_xy": [
+    -21.17,
+    -160.49
+   ],
+   "ground_elev_m": 405.45,
+   "height_m": 0.0,
+   "elev_m": 405.45,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) p.126 (\"barn door of a green warehouse south of the stage and bleachers\"); OSM way 771770829 (ref 12, colour=palegreen)",
+   "method": "identified as the only green building south of the stage; the Crooks-to-south-bleacher line extended passes ~8 m from it",
+   "uncertainty_m": 10.0,
+   "note": "Which door was hit is not documented.",
+   "polygon_latlon": [
+    [
+     40.8557994,
+     -79.9715239
+    ],
+    [
+     40.8556763,
+     -79.9713722
+    ],
+    [
+     40.8554568,
+     -79.9716835
+    ],
+    [
+     40.8555799,
+     -79.9718352
+    ],
+    [
+     40.8557994,
+     -79.9715239
+    ]
+   ]
+  },
+  {
+   "id": "grandstand_west",
+   "name": "Grandstand (west) - candidate announcer's-booth sniper post",
+   "category": "local_sniper",
+   "lat": 40.8559123,
+   "lon": -79.9731693,
+   "utm_e": 586546.5,
+   "utm_n": 4523269.5,
+   "local_xy": [
+    -153.5,
+    -130.5
+   ],
+   "ground_elev_m": 406.9,
+   "status": "estimated",
+   "source": "House Task Force final report (5 Dec 2024) p.56 (\"announcer's booth at the grandstand ... 380-yard distance\"); IRP App. B map labels \"Washington SWAT\" here; OSM way 608473757",
+   "method": "OSM footprint centroid",
+   "uncertainty_m": 30.0,
+   "note": "Centroid is 341 m (373 yd) from Crooks, closest of the two grandstands to the 380-yd figure.",
+   "polygon_latlon": [
+    [
+     40.8561996,
+     -79.9731396
+    ],
+    [
+     40.8561689,
+     -79.9729806
+    ],
+    [
+     40.8556078,
+     -79.9731697
+    ],
+    [
+     40.8556385,
+     -79.9733289
+    ],
+    [
+     40.8559465,
+     -79.9732275
+    ],
+    [
+     40.8561996,
+     -79.9731396
+    ]
+   ]
+  },
+  {
+   "id": "grandstand_east",
+   "name": "Grandstand (east, by the lake) - candidate local sniper post",
+   "category": "local_sniper",
+   "lat": 40.855879,
+   "lon": -79.9725588,
+   "utm_e": 586598.0,
+   "utm_n": 4523266.41,
+   "local_xy": [
+    -102.0,
+    -133.59
+   ],
+   "ground_elev_m": 406.0,
+   "status": "estimated",
+   "source": "IRP App. B map labels \"Butler ESU\" here; OSM way 608473758",
+   "method": "OSM footprint centroid",
+   "uncertainty_m": 20.0,
+   "note": "Centroid is 312 m (342 yd) from Crooks.",
+   "polygon_latlon": [
+    [
+     40.8557187,
+     -79.9726873
+    ],
+    [
+     40.8556919,
+     -79.9725429
+    ],
+    [
+     40.8560392,
+     -79.9724302
+    ],
+    [
+     40.856066,
+     -79.9725747
+    ],
+    [
+     40.8557187,
+     -79.9726873
+    ]
+   ]
+  },
+  {
+   "id": "tree_blocking_H2",
+   "name": "Tree just south of the AGR property that hid the eastern AGR roof from Hercules 2",
+   "category": "vegetation",
+   "lat": 40.8578513,
+   "lon": -79.9703986,
+   "utm_e": 586777.5,
+   "utm_n": 4523487.5,
+   "local_xy": [
+    77.5,
+    87.5
+   ],
+   "ground_elev_m": 406.82,
+   "elev_m": 423.11,
+   "height_m": 16.29,
+   "status": "measured",
+   "source": "lidar (March 2020, leaf-off) crown cluster E 586770-586783 N 4523477-4523495; OSM node 12052149570; House Task Force final report (5 Dec 2024) p.60, Fig. 11 p.61",
+   "method": "highest lidar return of the crown cluster",
+   "uncertainty_m": 1.0,
+   "note": "Top 423.1 m (~16 m above ground) in 2020; in July 2024 in full leaf and 4 seasons taller/wider. The H2->Crooks line passes through this crown (lidar test); the H1->Crooks line clears it by ~2.9 m (leaf-off)."
+  },
+  {
+   "id": "water_tower",
+   "name": "Water tower east of AGR",
+   "category": "landmark",
+   "lat": 40.8586762,
+   "lon": -79.968852,
+   "utm_e": 586906.78,
+   "utm_n": 4523580.6,
+   "local_xy": [
+    206.78,
+    180.6
+   ],
+   "ground_elev_m": 401.84,
+   "elev_m": 437.66,
+   "height_m": 35.82,
+   "status": "measured",
+   "source": "OSM way 1301352412; lidar",
+   "method": "OSM footprint centroid; top from lidar",
+   "uncertainty_m": 2.0,
+   "note": "H. Rept. 118-873 p.239 (Higgins): \"25 feet of no ladder ... remaining 75 feet to the catwalk\"."
+  },
+  {
+   "id": "agr_building6",
+   "name": "AGR \"Building 6\" - Crooks' roof",
+   "category": "structure",
+   "lat": 40.8582316,
+   "lon": -79.9705787,
+   "utm_e": 586761.83,
+   "utm_n": 4523529.53,
+   "local_xy": [
+    61.83,
+    129.53
+   ],
+   "ground_elev_m": 406.75,
+   "elev_m": 411.63,
+   "height_m": 4.88,
+   "status": "measured",
+   "source": "OSM way 1197259287; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "OSM note \"Location of Trump shooter on 7/13/2024\"; TF p.125 \"roof of AGR Building six\"; Beaver ESU numbering calls it building 1. One storey, metal, low gable: ridge runs E-W along the middle; eaves ~3.7-3.9 m, ridge ~4.85-4.9 m above ground; ~1.0 m rise over 12 m (about 4.5 deg, a 1-in-12 pitch). WaPo: roof \"rising 3.5 feet toward an angled peak\". [eave/pitch lists: north face, south face]",
+   "polygon_latlon": [
+    [
+     40.8583074,
+     -79.9708832
+    ],
+    [
+     40.8583107,
+     -79.9707966
+    ],
+    [
+     40.8583128,
+     -79.9707357
+    ],
+    [
+     40.8583217,
+     -79.9704859
+    ],
+    [
+     40.858323,
+     -79.970447
+    ],
+    [
+     40.8583267,
+     -79.9703496
+    ],
+    [
+     40.8582462,
+     -79.9703442
+    ],
+    [
+     40.8582156,
+     -79.9703426
+    ],
+    [
+     40.858184,
+     -79.970341
+    ],
+    [
+     40.8581035,
+     -79.9703357
+    ],
+    [
+     40.8580889,
+     -79.9707177
+    ],
+    [
+     40.8580832,
+     -79.9708683
+    ],
+    [
+     40.8581866,
+     -79.9708752
+    ],
+    [
+     40.8583074,
+     -79.9708832
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8581951,
+     -79.9708775
+    ],
+    [
+     40.8582204,
+     -79.9703409
+    ]
+   ],
+   "ridge_elev_m": 411.63,
+   "eave_elev_m": [
+    410.47,
+    410.64
+   ],
+   "pitch_deg": [
+    5.5,
+    4.5
+   ],
+   "ridge_bearing_grid_deg": 85.8
+  },
+  {
+   "id": "agr_two_storey",
+   "name": "AGR two-storey section (local snipers inside, 2nd floor)",
+   "category": "structure",
+   "lat": 40.8584412,
+   "lon": -79.9709077,
+   "utm_e": 586733.82,
+   "utm_n": 4523552.48,
+   "local_xy": [
+    33.82,
+    152.48
+   ],
+   "ground_elev_m": 407.1,
+   "elev_m": 414.9,
+   "height_m": 7.8,
+   "status": "measured",
+   "source": "OSM way 1301891124; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Beaver ESU numbering: building 2. Roof 7.5-7.8 m above ground (lidar). [eave/pitch lists: south face, north face]",
+   "polygon_latlon": [
+    [
+     40.8583262,
+     -79.9711092
+    ],
+    [
+     40.8584953,
+     -79.9711197
+    ],
+    [
+     40.858496,
+     -79.9710946
+    ],
+    [
+     40.8584967,
+     -79.9710708
+    ],
+    [
+     40.8584962,
+     -79.9710535
+    ],
+    [
+     40.858507,
+     -79.9707949
+    ],
+    [
+     40.8585098,
+     -79.9707567
+    ],
+    [
+     40.8585109,
+     -79.9707306
+    ],
+    [
+     40.8583397,
+     -79.9707192
+    ],
+    [
+     40.8583389,
+     -79.9707373
+    ],
+    [
+     40.8583367,
+     -79.9707984
+    ],
+    [
+     40.8583262,
+     -79.9711092
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8584768,
+     -79.9711251
+    ],
+    [
+     40.8584052,
+     -79.9707001
+    ]
+   ],
+   "ridge_elev_m": 414.9,
+   "eave_elev_m": [
+    412.6,
+    414.33
+   ],
+   "pitch_deg": [
+    12.6,
+    2.1
+   ],
+   "ridge_bearing_grid_deg": 101.8
+  },
+  {
+   "id": "agr_building3",
+   "name": "AGR \"Building 3\"",
+   "category": "structure",
+   "lat": 40.8584458,
+   "lon": -79.970462,
+   "utm_e": 586771.38,
+   "utm_n": 4523553.43,
+   "local_xy": [
+    71.38,
+    153.43
+   ],
+   "ground_elev_m": 406.29,
+   "elev_m": 410.87,
+   "height_m": 4.58,
+   "status": "measured",
+   "source": "OSM way 1304247890; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Ridge ~4.6 m above ground.",
+   "polygon_latlon": [
+    [
+     40.8585764,
+     -79.9703671
+    ],
+    [
+     40.8584685,
+     -79.9703599
+    ],
+    [
+     40.858459,
+     -79.9703592
+    ],
+    [
+     40.8584421,
+     -79.9703579
+    ],
+    [
+     40.8584119,
+     -79.9703556
+    ],
+    [
+     40.8583533,
+     -79.9703518
+    ],
+    [
+     40.8583496,
+     -79.9704487
+    ],
+    [
+     40.8583482,
+     -79.9704877
+    ],
+    [
+     40.8583397,
+     -79.9707192
+    ],
+    [
+     40.8585109,
+     -79.9707306
+    ],
+    [
+     40.8585193,
+     -79.9705016
+    ],
+    [
+     40.8585711,
+     -79.970505
+    ],
+    [
+     40.8585764,
+     -79.9703671
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.858427,
+     -79.9707302
+    ],
+    [
+     40.8584544,
+     -79.9703518
+    ]
+   ],
+   "ridge_elev_m": 410.87,
+   "eave_elev_m": [
+    409.94,
+    410.49
+   ],
+   "pitch_deg": [
+    4.0,
+    2.1
+   ],
+   "ridge_bearing_grid_deg": 83.9
+  },
+  {
+   "id": "agr_building2",
+   "name": "AGR \"Building 2\"",
+   "category": "structure",
+   "lat": 40.8586635,
+   "lon": -79.9706758,
+   "utm_e": 586753.08,
+   "utm_n": 4523577.38,
+   "local_xy": [
+    53.08,
+    177.38
+   ],
+   "ground_elev_m": 406.66,
+   "elev_m": 411.24,
+   "height_m": 4.58,
+   "status": "measured",
+   "source": "OSM way 1301247421; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Beaver ESU numbering: building 4. Ridge ~4.6 m above ground.",
+   "polygon_latlon": [
+    [
+     40.8585764,
+     -79.9703671
+    ],
+    [
+     40.8585711,
+     -79.970505
+    ],
+    [
+     40.858599,
+     -79.9705068
+    ],
+    [
+     40.8585941,
+     -79.9706373
+    ],
+    [
+     40.8585913,
+     -79.9707131
+    ],
+    [
+     40.8585895,
+     -79.9707607
+    ],
+    [
+     40.8585881,
+     -79.9708002
+    ],
+    [
+     40.8585853,
+     -79.9708727
+    ],
+    [
+     40.8585852,
+     -79.9708749
+    ],
+    [
+     40.8585831,
+     -79.9709291
+    ],
+    [
+     40.8585816,
+     -79.9709693
+    ],
+    [
+     40.8586676,
+     -79.9709752
+    ],
+    [
+     40.8586762,
+     -79.9709758
+    ],
+    [
+     40.8586852,
+     -79.9709763
+    ],
+    [
+     40.858807,
+     -79.9709843
+    ],
+    [
+     40.8588156,
+     -79.9707583
+    ],
+    [
+     40.8587592,
+     -79.9707546
+    ],
+    [
+     40.8587684,
+     -79.9705129
+    ],
+    [
+     40.8587698,
+     -79.9704739
+    ],
+    [
+     40.8587734,
+     -79.9703782
+    ],
+    [
+     40.8587422,
+     -79.9703761
+    ],
+    [
+     40.8587164,
+     -79.9703744
+    ],
+    [
+     40.8587015,
+     -79.9703734
+    ],
+    [
+     40.858597,
+     -79.9703685
+    ],
+    [
+     40.8585764,
+     -79.9703671
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8586574,
+     -79.9709775
+    ],
+    [
+     40.8586951,
+     -79.9703698
+    ]
+   ],
+   "ridge_elev_m": 411.24,
+   "eave_elev_m": [
+    409.79,
+    410.23
+   ],
+   "pitch_deg": [
+    5.1,
+    4.6
+   ],
+   "ridge_bearing_grid_deg": 84.6
+  },
+  {
+   "id": "barn16_north",
+   "name": "Barn 16 (north barn) - Hercules 2",
+   "category": "structure",
+   "lat": 40.8570767,
+   "lon": -79.9702325,
+   "utm_e": 586792.51,
+   "utm_n": 4523401.68,
+   "local_xy": [
+    92.51,
+    1.68
+   ],
+   "ground_elev_m": 406.89,
+   "elev_m": 413.95,
+   "height_m": 7.06,
+   "status": "measured",
+   "source": "OSM way 1301199951; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Ridge ~7.0 m above ground (WaPo: \"23-foot barn\"). Ridge runs WNW-ESE. [eave/pitch lists: north face, south face]",
+   "polygon_latlon": [
+    [
+     40.8570152,
+     -79.9704514
+    ],
+    [
+     40.8571245,
+     -79.9703954
+    ],
+    [
+     40.8572337,
+     -79.9703394
+    ],
+    [
+     40.8571144,
+     -79.9699323
+    ],
+    [
+     40.8568959,
+     -79.9700442
+    ],
+    [
+     40.8570152,
+     -79.9704514
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8571223,
+     -79.9703973
+    ],
+    [
+     40.8570032,
+     -79.9699885
+    ]
+   ],
+   "ridge_elev_m": 413.95,
+   "eave_elev_m": [
+    410.1,
+    411.12
+   ],
+   "pitch_deg": [
+    16.7,
+    12.8
+   ],
+   "ridge_bearing_grid_deg": 110.3
+  },
+  {
+   "id": "barn15_middle",
+   "name": "Barn 15 (middle barn) - no team",
+   "category": "structure",
+   "lat": 40.8568485,
+   "lon": -79.970313,
+   "utm_e": 586786.03,
+   "utm_n": 4523376.26,
+   "local_xy": [
+    86.03,
+    -23.74
+   ],
+   "ground_elev_m": 407.27,
+   "elev_m": 412.5,
+   "height_m": 5.23,
+   "status": "measured",
+   "source": "OSM way 1301199950; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Ridge ~5.2 m above ground; darker roof. CS team leader's planning photo was taken from here (HSGAC p.24).",
+   "polygon_latlon": [
+    [
+     40.8568498,
+     -79.9705371
+    ],
+    [
+     40.856917,
+     -79.9705027
+    ],
+    [
+     40.8569841,
+     -79.9704682
+    ],
+    [
+     40.8568635,
+     -79.9700568
+    ],
+    [
+     40.8567292,
+     -79.9701256
+    ],
+    [
+     40.8567473,
+     -79.9701874
+    ],
+    [
+     40.8568498,
+     -79.9705371
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8569293,
+     -79.970502
+    ],
+    [
+     40.8567835,
+     -79.9700921
+    ]
+   ],
+   "ridge_elev_m": 412.5,
+   "eave_elev_m": [
+    409.95,
+    410.7
+   ],
+   "pitch_deg": [
+    16.0,
+    11.5
+   ],
+   "ridge_bearing_grid_deg": 114.4
+  },
+  {
+   "id": "barn14_south",
+   "name": "Barn 14 (south barn) - Hercules 1",
+   "category": "structure",
+   "lat": 40.8566913,
+   "lon": -79.9704997,
+   "utm_e": 586770.49,
+   "utm_n": 4523358.63,
+   "local_xy": [
+    70.49,
+    -41.37
+   ],
+   "ground_elev_m": 406.89,
+   "elev_m": 413.19,
+   "height_m": 6.3,
+   "status": "measured",
+   "source": "OSM way 1301199949; USGS 3DEP lidar PA_WesternPA_2_2019 (flown 2020-03-08)",
+   "method": "footprint from OSM; heights from lidar points inside the footprint (gable fit)",
+   "uncertainty_m": 0.5,
+   "note": "Ridge ~6.2-6.3 m above ground. [eave/pitch lists: north face, south face]",
+   "polygon_latlon": [
+    [
+     40.8565176,
+     -79.9702947
+    ],
+    [
+     40.8566225,
+     -79.9706526
+    ],
+    [
+     40.856658,
+     -79.9706344
+    ],
+    [
+     40.8567215,
+     -79.9706019
+    ],
+    [
+     40.8567837,
+     -79.97057
+    ],
+    [
+     40.8568204,
+     -79.9705512
+    ],
+    [
+     40.8567155,
+     -79.9701932
+    ],
+    [
+     40.8565176,
+     -79.9702947
+    ]
+   ],
+   "ridge_latlon": [
+    [
+     40.8567177,
+     -79.9706048
+    ],
+    [
+     40.8566133,
+     -79.9702446
+    ]
+   ],
+   "ridge_elev_m": 413.19,
+   "eave_elev_m": [
+    410.05,
+    410.57
+   ],
+   "pitch_deg": [
+    14.9,
+    13.4
+   ],
+   "ridge_bearing_grid_deg": 110.2
+  },
+  {
+   "id": "fence_outer",
+   "name": "Outer chain-link fence (AGR side)",
+   "category": "perimeter",
+   "lat": 40.8571383,
+   "lon": -79.9703493,
+   "utm_e": 586782.59,
+   "utm_n": 4523408.4,
+   "local_xy": [
+    82.59,
+    8.4
+   ],
+   "ground_elev_m": 407.24,
+   "height_m": 0.0,
+   "elev_m": 407.24,
+   "status": "measured",
+   "source": "OSM way 1302551620 (mapped July 2024); House Task Force final report (5 Dec 2024) p.9 (\"four-feet to six-feet tall chain link\"), p.48 (\"double fence line\"); IRP p.10",
+   "method": "OSM polyline",
+   "uncertainty_m": 1.0,
+   "note": "Position is the polyline vertex mean; use polyline_latlon.",
+   "polyline_latlon": [
+    [
+     40.8574753,
+     -79.9740113
+    ],
+    [
+     40.8576751,
+     -79.9742541
+    ],
+    [
+     40.8586255,
+     -79.9731629
+    ],
+    [
+     40.8578204,
+     -79.9704926
+    ],
+    [
+     40.8572232,
+     -79.9684832
+    ],
+    [
+     40.8569089,
+     -79.9674505
+    ],
+    [
+     40.855689,
+     -79.9673796
+    ],
+    [
+     40.855689,
+     -79.9675606
+    ]
+   ]
+  },
+  {
+   "id": "fence_inner",
+   "name": "Inner chain-link fence (rally side)",
+   "category": "perimeter",
+   "lat": 40.8568368,
+   "lon": -79.9701028,
+   "utm_e": 586803.76,
+   "utm_n": 4523375.17,
+   "local_xy": [
+    103.76,
+    -24.83
+   ],
+   "ground_elev_m": 407.49,
+   "height_m": 0.0,
+   "elev_m": 407.49,
+   "status": "measured",
+   "source": "OSM way 642237335 (mapped July 2024); House Task Force final report (5 Dec 2024) p.9 (\"four-feet to six-feet tall chain link\"), p.48 (\"double fence line\"); IRP p.10",
+   "method": "OSM polyline",
+   "uncertainty_m": 1.0,
+   "note": "Position is the polyline vertex mean; use polyline_latlon.",
+   "polyline_latlon": [
+    [
+     40.8573916,
+     -79.97371
+    ],
+    [
+     40.8574634,
+     -79.973679
+    ],
+    [
+     40.8579594,
+     -79.973105
+    ],
+    [
+     40.8573335,
+     -79.9710176
+    ],
+    [
+     40.8573272,
+     -79.9709967
+    ],
+    [
+     40.8573221,
+     -79.9709773
+    ],
+    [
+     40.8573184,
+     -79.970963
+    ],
+    [
+     40.8574525,
+     -79.9708949
+    ],
+    [
+     40.8574706,
+     -79.9708857
+    ],
+    [
+     40.8568735,
+     -79.9688891
+    ],
+    [
+     40.8567234,
+     -79.9683875
+    ],
+    [
+     40.8562907,
+     -79.968478
+    ],
+    [
+     40.856269,
+     -79.9684825
+    ],
+    [
+     40.8562455,
+     -79.9684873
+    ],
+    [
+     40.8558456,
+     -79.9685682
+    ],
+    [
+     40.85585,
+     -79.968599
+    ],
+    [
+     40.8559185,
+     -79.9690767
+    ],
+    [
+     40.8563934,
+     -79.9689866
+    ],
+    [
+     40.8564142,
+     -79.9689827
+    ],
+    [
+     40.8568735,
+     -79.9688891
+    ]
+   ]
+  }
+ ],
+ "distances": [
+  {
+   "from_id": "crooks_firing",
+   "to_id": "podium_trump",
+   "horizontal_m": 140.7,
+   "grid_m": 140.7,
+   "slant_m": 140.7,
+   "yards": 153.9,
+   "azimuth_true_deg": 198.2,
+   "record": "OIG 155 yd (3-D model); TF/Higgins ~150 yd; NBC ~148 yd; IRP <150 yd; HSGAC <200 yd"
+  },
+  {
+   "from_id": "cs_H1",
+   "to_id": "crooks_death",
+   "horizontal_m": 169.9,
+   "grid_m": 169.8,
+   "slant_m": 169.8,
+   "yards": 185.8,
+   "azimuth_true_deg": 1.3,
+   "record": "H1 rangefinder \"approximately 200 yards\"; Higgins 195 yd (\"200 yds\" graphic); WaPo ~550 ft"
+  },
+  {
+   "from_id": "cs_H2",
+   "to_id": "crooks_firing",
+   "horizontal_m": 124.1,
+   "grid_m": 124.0,
+   "slant_m": 124.1,
+   "yards": 135.7,
+   "azimuth_true_deg": 353.7,
+   "record": "WaPo ~400 ft (\"23-foot barn\")"
+  },
+  {
+   "from_id": "esu_operator_shot9",
+   "to_id": "crooks_firing",
+   "horizontal_m": 112.9,
+   "grid_m": 112.8,
+   "slant_m": 112.9,
+   "yards": 123.4,
+   "azimuth_true_deg": 3.3,
+   "record": "Higgins ~115 yd (\"114 yds\" graphic); TF Aug 12 addendum ~100 yd to the building"
+  },
+  {
+   "from_id": "local_sniper_post_A",
+   "to_id": "crooks_firing",
+   "horizontal_m": 50.3,
+   "grid_m": 50.3,
+   "slant_m": 50.3,
+   "yards": 55.0,
+   "azimuth_true_deg": 105.0,
+   "record": "-"
+  },
+  {
+   "from_id": "local_sniper_post_B",
+   "to_id": "crooks_firing",
+   "horizontal_m": 41.6,
+   "grid_m": 41.6,
+   "slant_m": 41.6,
+   "yards": 45.5,
+   "azimuth_true_deg": 109.9,
+   "record": "-"
+  },
+  {
+   "from_id": "local_sniper_post_A",
+   "to_id": "podium_trump",
+   "horizontal_m": 146.7,
+   "grid_m": 146.7,
+   "slant_m": 146.7,
+   "yards": 160.5,
+   "azimuth_true_deg": 178.2,
+   "record": "-"
+  },
+  {
+   "from_id": "grandstand_west",
+   "to_id": "crooks_firing",
+   "horizontal_m": 340.7,
+   "grid_m": 340.6,
+   "slant_m": 340.7,
+   "yards": 372.6,
+   "azimuth_true_deg": 41.3,
+   "record": "TF p.56: 380 yd from the announcer's booth"
+  },
+  {
+   "from_id": "grandstand_east",
+   "to_id": "crooks_firing",
+   "horizontal_m": 312.2,
+   "grid_m": 312.1,
+   "slant_m": 312.2,
+   "yards": 341.5,
+   "azimuth_true_deg": 33.8,
+   "record": "TF p.56: 380 yd"
+  },
+  {
+   "from_id": "cs_H1",
+   "to_id": "podium_trump",
+   "horizontal_m": 53.1,
+   "grid_m": 53.1,
+   "slant_m": 53.3,
+   "yards": 58.1,
+   "azimuth_true_deg": 310.7,
+   "record": "H1 at the \"seven o'clock\""
+  },
+  {
+   "from_id": "cs_H2",
+   "to_id": "podium_trump",
+   "horizontal_m": 58.5,
+   "grid_m": 58.5,
+   "slant_m": 58.6,
+   "yards": 64.0,
+   "azimuth_true_deg": 259.8,
+   "record": "H2 at the \"five o'clock\""
+  },
+  {
+   "from_id": "crooks_firing",
+   "to_id": "victim_comperatore",
+   "horizontal_m": 114.0,
+   "grid_m": 114.0,
+   "slant_m": 114.1,
+   "yards": 124.7,
+   "azimuth_true_deg": 197.1,
+   "record": "-"
+  },
+  {
+   "from_id": "crooks_firing",
+   "to_id": "victim_surviving_1",
+   "horizontal_m": 164.0,
+   "grid_m": 163.9,
+   "slant_m": 164.0,
+   "yards": 179.3,
+   "azimuth_true_deg": 196.3,
+   "record": "-"
+  },
+  {
+   "from_id": "crooks_firing",
+   "to_id": "esu_operator_shot9",
+   "horizontal_m": 112.9,
+   "grid_m": 112.8,
+   "slant_m": 112.9,
+   "yards": 123.4,
+   "azimuth_true_deg": 183.3,
+   "record": "-"
+  },
+  {
+   "from_id": "agr_building6 (nearest corner, SW)",
+   "to_id": "podium_trump",
+   "horizontal_m": 119.6,
+   "yards": 130.8,
+   "record": "IRP p.10: portions of the AGR complex \"within approximately 130 yards of the protectee\"; Maher (JAES 2025) ~130 m"
+  }
+ ]
+}

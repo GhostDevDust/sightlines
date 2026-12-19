@@ -1,0 +1,14 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "Sightlines: forensic reconstructions of documented shootings (geometry, optics and timing from the official record).",
+	"Modules": [
+		{ "Name": "Sightlines", "Type": "Runtime", "LoadingPhase": "Default", "AdditionalDependencies": ["Engine"] }
+	],
+	"Plugins": [
+		{ "Name": "PythonScriptPlugin", "Enabled": true },
+		{ "Name": "EditorScriptingUtilities", "Enabled": true },
+		{ "Name": "ProceduralMeshComponent", "Enabled": true }
+	]
+}

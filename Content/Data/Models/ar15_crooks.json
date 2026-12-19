@@ -1,0 +1,54 @@
+{
+ "name": "DPMS Panther Arms A-15 (AR-15 type) with AEMS red-dot sight and flip-up iron sights",
+ "frame": "cm; X forward along the bore, Y right, Z up; origin at the muzzle",
+ "overall_length_in": 36.4,
+ "keys": {
+  "muzzle": [
+   0,
+   0,
+   0
+  ],
+  "rear_notch": [
+   -59.05,
+   0.0,
+   5.2
+  ],
+  "front_tip": [
+   -7.6,
+   0.0,
+   5.2
+  ],
+  "eye_iron": [
+   -71.55,
+   0.0,
+   5.2
+  ],
+  "eye_dot": [
+   -71.55,
+   0.0,
+   5.2
+  ],
+  "dot_center": [
+   -49.0,
+   0.0,
+   5.2
+  ],
+  "eye_scope": [
+   -71.55,
+   0.0,
+   5.2
+  ],
+  "scope_camera": [
+   -71.55,
+   0.0,
+   5.2
+  ],
+  "sight_height_cm": 5.2
+ },
+ "sources": [
+  "FBI evidence photo extended-rifle-pic.jpg (FBI Laboratory 2024-01571, item 28; fbi.gov Butler photos, 28 Aug 2024): side profile, part positions, sight heights (inch ruler in frame, 88.34 px/in)",
+  "House Task Force final report (H. Rept. 118-873) pp. 132, 143: DPMS AR-15 type, 5.56 mm, Magpul stock, AEMS optic",
+  "FBI 29 Jul 2024 update: DPMS AR-15 style, collapsible stock"
+ ],
+ "estimated": "widths seen from above; the magazine (none in the photo); the AEMS window size and co-witness height; the eye position; the stock before its cheek piece broke"
+}

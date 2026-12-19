@@ -1,0 +1,16 @@
+{"gcp": [
+ [866.5, 545, 586736.1, 4523537.6, "B6 NW"],
+ [868, 640, 586737.6, 4523512.8, "B6 SW"],
+ [1033, 640, 586782.5, 4523515.6, "B6 SE"],
+ [1033, 542, 586781.0, 4523540.3, "B6 NE"],
+ [790, 537, 586717.0, 4523539.5, "2-storey SW"],
+ [457, 194, 586626.6, 4523629.1, "AmGlass upper NW"],
+ [531, 194, 586645.0, 4523629.9, "AmGlass upper NE"],
+ [438, 343, 586622.2, 4523591.2, "AmGlass main SW"]
+],
+"markers": [[990.4, 572.9, "Suspect down (Beaver ESU map)"], [838.75, 525.8, "Butler Co. sniper (triangle)"], [807.5, 532.1, "BCESU sniper (square, bldg 2)"],
+            [848.75, 358.3, "BCESU sniper (square, bldg 4)"], [783.3, 546.7, "Suspect first spotted"], [800, 444.6, "Last known position of suspect"],
+            [650.3, 324, "Bicycle and backpack"], [1007, 536.25, "Main ladder to roof after incident"], [1030, 443.3, "Black tactical ladder, medic entrance"],
+            [1045.8, 586.25, "Uniformed patrol meets"]],
+"draw_ways": [1197259287, 1301891124, 1304247890, 1301247421, 1306269015, 1197259278, 1197259285, 1301350631, 1301350630, 1197259286]
+}

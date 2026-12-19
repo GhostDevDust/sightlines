@@ -1,0 +1,25 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.VC.db
+__pycache__/
+*.pyc
+*.bak
+
+# Research downloads are not in the repo (reports, photos, lidar, map extracts: about 1 GB, and not all ours to
+# republish). The scripts in research/tools and research/butler/tools fetch and rebuild them; see research/README.md.
+research/dl/
+research/butler/dl/
+research/butler/sources/
+research/butler/work/figs/
+research/**/*.npz
+research/**/*.npy
+research/**/*.png
+research/**/*.jpg
+research/**/*.pdf
+research/data-osm-dealey.json
+research/butler/geo/osm.json

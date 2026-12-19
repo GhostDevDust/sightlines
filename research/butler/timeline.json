@@ -1,0 +1,3784 @@
+{
+ "case": "butler-2024-07-13",
+ "title": "Attempted assassination of Donald J. Trump, Butler Farm Show, Butler, PA - 13 July 2024",
+ "built": "2026-12-17",
+ "timezone": "America/New_York (EDT, UTC-4)",
+ "legend": {
+  "status": {
+   "documented": "stated in an official record (congressional report, agency report, sworn testimony, FBI/USSS statement). Statements by individual members or senators are flagged as such.",
+   "reported": "news reporting only (not in the official record)",
+   "measured": "measured by me from an official image with a scale",
+   "derived": "computed from documented values",
+   "estimated": "my inference; reasoning in the note"
+  },
+  "precision": {
+   "second": "to the second in a timestamped record (radio log, camera, e-mail header)",
+   "minute": "to the minute",
+   "approx": "stated as approximate",
+   "range": "time .. time_end",
+   "relative": "placed by its offset from the first shot (t_rel_s); clock time derived",
+   "day": "date only"
+  }
+ },
+ "replay_anchor": {
+  "first_shot_clock": "18:11:32",
+  "basis": "HTF Appendix V (18:11:32); radio-log window 18:11:30-18:11:33",
+  "uncertainty_s": 2
+ },
+ "clock_notes": [
+  "All times are Eastern Daylight Time (UTC-4).",
+  "No official source publishes a cross-calibration of the clocks involved (Butler County radio logs, police dash/body cameras, USSS e-mail/phone records, phone location data, campaign video). The radio-log times (Ops-3/Ops-4 and sheriff's channels) are the backbone of the IRP chronology and of the HTF and HSGAC second-level times.",
+  "First shot: HTF App. V gives 18:11:32. On the radio-log clock the commander's call that starts at 18:11:25 ends with 'shots fired' (OIG transcription) and the first 'shots fired' call is logged at 18:11:33 (IRP), so 18:11:30-18:11:33 is the supported window. HSGAC's 'approximately 6:11:25' appears to be the start of the 6:11:25-6:11:34 radio window, not the shot. Sen. Kennedy's '6:12' was a question, not a finding.",
+  "The IRP says its Appendix A times are 'estimated and approximate only'; where it gives seconds (radio messages) they come from the radio logs.",
+  "Shot clock times after the first are derived: T0 (18:11:32) + offsets from Rep. Higgins' audio-video study (or the USSS 15.5 s for the counter-sniper shot). Use t_rel_s for the replay; the absolute clock may be off by about +/-2 s.",
+  "Trump's on-stage reactions are timed by the IRP relative to the first shots from the CNN video, not by clock time."
+ ],
+ "sources": {
+  "HTF": {
+   "title": "Final Report of Findings and Recommendations of the Task Force on the Attempted Assassination of Donald J. Trump (H. Rept. 118-873)",
+   "author": "U.S. House of Representatives, Task Force on the Attempted Assassination of Donald J. Trump",
+   "date": "2024-12-05 (adopted; released 2024-12-10)",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt873/pdf/CRPT-118hrpt873.pdf",
+   "local": "sources/house-tf-final/CRPT-118hrpt873.pdf",
+   "kind": "official",
+   "pages": "printed page = PDF page - 8. Appendix V (timeline) = pp. 187-204."
+  },
+  "HTF-HIGGINS": {
+   "title": "Additional Views of Rep. Clay Higgins, incl. his 12 Aug 2024 preliminary report (in H. Rept. 118-873)",
+   "author": "Rep. Clay Higgins (Task Force member)",
+   "date": "2024-12-05",
+   "url": "https://www.govinfo.gov/content/pkg/CRPT-118hrpt873/pdf/CRPT-118hrpt873.pdf",
+   "local": "sources/house-tf-final/CRPT-118hrpt873.pdf",
+   "kind": "official document, one member's own analysis (not a Task Force finding)",
+   "pages": "pp. 211-240"
+  },
+  "HTF-INT": {
+   "title": "Interim Staff Report: Investigating the Stunning Security Failures on July 13, 2024 in Butler, Pennsylvania",
+   "author": "U.S. House Task Force on the Attempted Assassination of Donald J. Trump (staff)",
+   "date": "2024-10-21",
+   "url": "https://taskforce.house.gov/sites/evo-subsites/july13taskforce.house.gov/files/evo-media-document/task-force-interim-staff-report-10.21.2024.pdf",
+   "local": "sources/house-tf-interim/task-force-interim-staff-report-10.21.2024.pdf",
+   "kind": "official (staff report; superseded by the final report)",
+   "pages": "printed page = PDF page"
+  },
+  "HSGAC24": {
+   "title": "Examination of U.S. Secret Service Planning and Security Failures Related to the July 13, 2024 Assassination Attempt - Interim Joint Report (HSGAC & PSI bipartisan staff report)",
+   "author": "U.S. Senate Committee on Homeland Security and Governmental Affairs",
+   "date": "2024-09 (PDF dated 2024-09-24; released 2024-09-25)",
+   "url": "https://www.capito.senate.gov/download/usss-hsgac-interim-report?download=1",
+   "local": "sources/hsgac-2024-interim/capito-usss-hsgac-interim-report.pdf",
+   "kind": "official",
+   "pages": "printed page = PDF page - 3. Some pages are scans (no text layer); see pages/*.png"
+  },
+  "HSGAC24-ES": {
+   "title": "HSGAC interim report - executive summary",
+   "author": "U.S. Senate HSGAC",
+   "date": "2024-09",
+   "url": "https://www.hsgac.senate.gov/wp-content/uploads/USSS-HSGAC-Interim-Report-Executive-Summary.pdf",
+   "local": "sources/hsgac-2024-interim/USSS-HSGAC-Interim-Report-Executive-Summary.pdf",
+   "kind": "official",
+   "pages": ""
+  },
+  "HSGAC25": {
+   "title": "One Year Later: The U.S. Secret Service's Failures Surrounding the July 13, 2024 Assassination Attempt - Final Report (HSGAC Chairman Paul report)",
+   "author": "U.S. Senate HSGAC, Chairman Rand Paul",
+   "date": "2025-07 (released 2025-07-13)",
+   "url": "https://www.hsgac.senate.gov/wp-content/uploads/USSS-Chairman-Report-Final-July-20254.pdf",
+   "local": "sources/hsgac-2025-paul/USSS-Chairman-Report-Final-July-2025.pdf",
+   "kind": "official",
+   "pages": "printed page = PDF page - 1"
+  },
+  "IRP": {
+   "title": "Report of the Independent Review Panel on the July 13, 2024 Assassination Attempt in Butler, Pennsylvania (with Appendix A chronology and Appendix B site map)",
+   "author": "Independent Review Panel (M. Filip, J. Napolitano, F. Townsend, D. Mitchell) for DHS",
+   "date": "2024-10-15 (letter); released by DHS 2024-10-17",
+   "url": "https://www.dhs.gov/sites/default/files/2024-10/24_1017_opa-Independent-Review-Panel-Final-Report-and-Accompanying-Materials.pdf",
+   "local": "sources/dhs-irp/24_1017_opa-Independent-Review-Panel-Final-Report.pdf",
+   "kind": "official",
+   "pages": "main text: printed page = PDF page - 3; Appendix A pp. i-xiii (PDF 39-51); Appendix A times are stated by the Panel to be 'estimated and approximate only'"
+  },
+  "OIG26": {
+   "title": "The Secret Service Missed Opportunities to Prevent and Disrupt the Attempted Assassination of President Trump on July 13, 2024 (OIG-26-13, redacted)",
+   "author": "DHS Office of Inspector General",
+   "date": "2026-06-30",
+   "url": "https://www.oig.dhs.gov/sites/default/files/assets/2026-07/OIG-26-13-Jul26-Redacted.pdf",
+   "local": "sources/dhs-oig-26-13/OIG-26-13-Jul26-Redacted.pdf",
+   "kind": "official (built its own 3D model of the site)",
+   "pages": "printed page = PDF page - 4"
+  },
+  "GAO25": {
+   "title": "Secret Service: Gaps in Policy and Threat Information Sharing Hindered Efforts to Secure 2024 Trump Campaign Rally (GAO-25-108568SU, released by Sen. Grassley)",
+   "author": "U.S. Government Accountability Office",
+   "date": "2025-07",
+   "url": "https://grassley.senate.gov/imo/media/doc/gao_usss_report_released_by_chairman_grassley.pdf",
+   "local": "sources/gao-25-108568/gao_usss_report_released_by_chairman_grassley.pdf",
+   "kind": "official",
+   "pages": "printed page = PDF page - 4"
+  },
+  "USSS-MAR": {
+   "title": "U.S. Secret Service July 13 Mission Assurance Report Summary (Sept 2024) and Mission Assurance Inquiry Summary (Nov 2024)",
+   "author": "U.S. Secret Service",
+   "date": "2024-09-20 / 2024-11",
+   "url": "https://www.secretservice.gov/sites/default/files/reports/2024-09/FOR-RELEASE-U.S-Secret-Service-July-13-Mission-Assurance-Report-Summary.pdf ; https://www.secretservice.gov/sites/default/files/reports/2024-11/Mission-Assurance-Inquiry-Summary.pdf",
+   "local": "sources/usss-mar/",
+   "kind": "official (summaries; the full report is classified)",
+   "pages": ""
+  },
+  "SHRG": {
+   "title": "Examination of the Security Failures Leading to the Assassination Attempt on Former President Trump - joint hearing, Senate HSGAC and Judiciary, 30 July 2024 (S. Hrg. 118-379 transcript)",
+   "author": "U.S. Senate",
+   "date": "2024-07-30",
+   "url": "https://www.govinfo.gov/content/pkg/CHRG-118shrg56406/pdf/CHRG-118shrg56406.pdf",
+   "local": "sources/senate-hearing-2024-07-30/CHRG-118shrg56406.pdf",
+   "kind": "official (sworn testimony; senators' remarks are not findings)",
+   "pages": "printed page = PDF page - 4"
+  },
+  "ROWE": {
+   "title": "Written testimony of USSS Acting Director Ronald L. Rowe Jr., joint Senate hearing",
+   "author": "U.S. Secret Service",
+   "date": "2024-07-30",
+   "url": "https://www.judiciary.senate.gov/download/2024-07-30-testimony-rowe?download=1",
+   "local": "sources/senate-hearing-2024-07-30/2024-07-30-testimony-rowe.pdf",
+   "kind": "official",
+   "pages": "pages 5-6 of the statement"
+  },
+  "FBI-0714": {
+   "title": "FBI Remarks to Media on the Butler, Pennsylvania, Assassination Attempt (14 July call) and FBI statements of 13-15 July",
+   "author": "FBI",
+   "date": "2024-07-14",
+   "url": "https://www.fbi.gov/news/speeches-and-testimony/remarks-to-media-on-the-butler-pennsylvania-assassination-attempt",
+   "local": "sources/fbi/2024-07-14-remarks-to-media.html (+ 2024-07-14-fbi-statement, 2024-07-14-update-on-investigation)",
+   "kind": "official",
+   "pages": ""
+  },
+  "FBI-0729": {
+   "title": "FBI: Investigative Updates on the Butler, Pennsylvania, Assassination Attempt (29 July media call transcript) and SAC Kevin Rojek's prepared remarks",
+   "author": "FBI (Deputy Director Abbate, SAC Rojek)",
+   "date": "2024-07-29",
+   "url": "https://www.fbi.gov/news/speeches-and-testimony/investigative-updates-on-the-butler-pennsylvania-assassination-attempt",
+   "local": "sources/fbi/2024-07-30-abbate-investigative-updates.html ; sources/fbi/2024-07-rojek-press-briefing.html",
+   "kind": "official",
+   "pages": ""
+  },
+  "FBI-ABBATE": {
+   "title": "Deputy Director Abbate's Opening Statement to the Joint Hearing of the Senate Judiciary and HSGAC Committees",
+   "author": "FBI",
+   "date": "2024-07-30",
+   "url": "https://www.fbi.gov/news/speeches-and-testimony/deputy-director-abbates-opening-statement-to-the-joint-hearing-of-the-senate-judiciary-and-homeland-security-and-governmental-affairs-committees",
+   "local": "sources/fbi/2024-07-30-abbate-opening-statement.html",
+   "kind": "official",
+   "pages": ""
+  },
+  "FBI-0828": {
+   "title": "FBI Remarks to Media on the Butler, Pennsylvania, Assassination Attempt (28 Aug call transcript) and SAC Rojek's prepared remarks",
+   "author": "FBI (SAC Kevin Rojek, EAD Robert Wells)",
+   "date": "2024-08-28",
+   "url": "https://www.fbi.gov/news/speeches-and-testimony/remarks-to-media-on-the-butler-pennsylvania-assassination-attempt-08282024",
+   "local": "sources/fbi/2024-08-28-remarks-to-media.html ; sources/fbi/2024-08-28-rojek-remarks.html",
+   "kind": "official",
+   "pages": ""
+  },
+  "FBI-PHOTOS": {
+   "title": "FBI: Butler Investigation Evidence Photos (rifle, rifle and backpack, IEDs in trunk, A/C unit)",
+   "author": "FBI",
+   "date": "2024-08-28",
+   "url": "https://www.fbi.gov/news/press-releases/butler-investigation-photos",
+   "local": "sources/fbi/2024-08-28-butler-investigation-photos.html ; sources/fbi/photos/",
+   "kind": "official",
+   "pages": ""
+  }
+ },
+ "timeline": [
+  {
+   "id": "pre-0703",
+   "date": "2024-07-03",
+   "precision": "day",
+   "phase": "before",
+   "text": "The Trump campaign publicly announces the Butler rally.",
+   "who": "Trump campaign",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. i"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "id": "pre-0704",
+   "date": "2024-07-04",
+   "precision": "day",
+   "phase": "before",
+   "text": "Crooks searches online for details of the former president's Butler campaign event.",
+   "who": "Crooks",
+   "where": "online",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 187"
+    }
+   ]
+  },
+  {
+   "id": "pre-0705",
+   "date": "2024-07-05",
+   "precision": "day",
+   "phase": "before",
+   "text": "Crooks searches 'when is the DNC convention' and 'when is the RNC in 2024', plus information about the Butler Farm Show and a nearby hospital.",
+   "who": "Crooks",
+   "where": "online",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 188"
+    }
+   ]
+  },
+  {
+   "id": "pre-0706",
+   "date": "2024-07-06",
+   "precision": "day",
+   "phase": "before",
+   "text": "Crooks registers to attend the rally and searches how far Oswald was from Kennedy, where Trump will speak from at the Butler Farm Show, 'Butler Farm Show podium' and 'Butler Farm Show photos'.",
+   "who": "Crooks",
+   "where": "online",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": ""
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 188"
+    }
+   ],
+   "note": "Wording of the Oswald search differs slightly between FBI statements ('how far was Oswald from Kennedy' / 'how far away was Oswald from Kennedy')."
+  },
+  {
+   "id": "pre-0707",
+   "date": "2024-07-07",
+   "time": "09:48:00",
+   "time_end": "10:45:00",
+   "precision": "range",
+   "phase": "before",
+   "text": "Reconnaissance visit: Crooks drives to the Butler Farm Show, parks, walks part of the exterior fence line, then drives past the Farm Show and the AGR property before heading home.",
+   "who": "Crooks",
+   "where": "Butler Farm Show exterior fence; AGR complex",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 188 (09:48-10:45)"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek: about 20 minutes in the area, including around the AGR buildings"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "about 20 minutes"
+    }
+   ]
+  },
+  {
+   "id": "pre-0708",
+   "date": "2024-07-08",
+   "precision": "day",
+   "phase": "before",
+   "text": "Crooks searches 'AGR International'.",
+   "who": "Crooks",
+   "where": "online",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 17"
+    }
+   ]
+  },
+  {
+   "id": "pre-0709",
+   "date": "2024-07-09",
+   "precision": "day",
+   "phase": "before",
+   "text": "Crooks searches 'ballistic calculator' (also 'butler farm show photos' and 'agr international' per the Task Force). The same day the Secret Service approves counter-sniper teams for the rally because of threat intelligence (not specific to Butler).",
+   "who": "Crooks; USSS",
+   "where": "online",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 189"
+    },
+    {
+     "id": "USSS-MAR",
+     "loc": "Nov 2024 summary"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 7 fn. 19"
+    }
+   ]
+  },
+  {
+   "id": "pre-0710",
+   "date": "2024-07-10",
+   "time": "09:25:00",
+   "time_end": "09:48:00",
+   "precision": "range",
+   "phase": "before",
+   "text": "Crooks buys a SwissGear backpack at a store in Bethel Park; he also searches 'weather in Butler'. The Secret Service counter-sniper advance officer arrives at the site the same day.",
+   "who": "Crooks; USSS counter-sniper team leader",
+   "where": "Bethel Park, PA",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 190 (09:25-09:48)"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": ""
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. ii"
+    }
+   ]
+  },
+  {
+   "id": "pre-0712",
+   "date": "2024-07-12",
+   "time": "14:43:00",
+   "time_end": "16:04:00",
+   "precision": "range",
+   "phase": "before",
+   "text": "Crooks practises at the Clairton Sportsmen's Club rifle range, with what the FBI believes was the same rifle.",
+   "who": "Crooks",
+   "where": "Clairton Sportsmen's Club, Clairton, PA",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 17; App. V p. 192 (14:43-16:04)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 72: range log sign-in 2:45 pm"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks"
+    }
+   ]
+  },
+  {
+   "id": "am-briefings",
+   "date": "2024-07-13",
+   "time": "09:00:00",
+   "precision": "approx",
+   "phase": "morning",
+   "text": "Butler County ESU briefs local tactical units (Butler ESU, Beaver ESU, Washington SWAT); Secret Service not present. The Secret Service holds its own post-stander briefing at 10:00.",
+   "who": "Butler ESU; USSS",
+   "where": "Butler Farm Show",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. iii"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 18; App. V p. 192 (09:15)"
+    }
+   ],
+   "alt": [
+    {
+     "time": "09:15:00",
+     "src": "HTF App. V p. 192"
+    },
+    {
+     "time": "09:30:00",
+     "src": "HTF p. 18 fn. 108"
+    }
+   ]
+  },
+  {
+   "id": "am-ladder",
+   "date": "2024-07-13",
+   "time": "09:26:00",
+   "precision": "minute",
+   "phase": "morning",
+   "text": "Crooks buys a 5.5-foot (5 ft 5 in) ladder at a hardware store in Bethel Park. The FBI says the ladder was never taken to Butler; it was left near his home, about 50 miles away.",
+   "who": "Crooks",
+   "where": "Bethel Park, PA",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 192; p. 25 ('around 9:30')"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks: ladder not used"
+    }
+   ]
+  },
+  {
+   "id": "am-snipers-in",
+   "date": "2024-07-13",
+   "time": "10:30:00",
+   "precision": "approx",
+   "phase": "morning",
+   "text": "The last of the three local counter-snipers (one Butler ESU, two Beaver ESU) is inside the AGR building, behind second-floor windows overlooking the risers, stage and crowd field.",
+   "who": "local snipers",
+   "where": "AGR building, 2nd floor",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "p. 7 and fn. 23; App. A p. iii"
+    },
+    {
+     "id": "USSS-MAR",
+     "loc": "Sept 2024 summary"
+    }
+   ]
+  },
+  {
+   "id": "am-visit2",
+   "date": "2024-07-13",
+   "time": "10:58:00",
+   "time_end": "11:50:00",
+   "precision": "range",
+   "phase": "morning",
+   "text": "Crooks is back near the Butler Farm Show for about an hour (second scouting trip), then drives home.",
+   "who": "Crooks",
+   "where": "Butler Farm Show vicinity",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 72: PSP phone data 10:58-11:50"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 25: around 11:00, about 70 minutes; App. V p. 193: 10:59-11:05 drove near the Farm Show"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek: ~11:00, over an hour"
+    }
+   ],
+   "alt": [
+    {
+     "time": "10:00:00",
+     "src": "FBI-ABBATE (written statement: 'approximately 10 a.m.', ~70 min)"
+    }
+   ]
+  },
+  {
+   "id": "am-cuas-down",
+   "date": "2024-07-13",
+   "time": "11:30:00",
+   "precision": "approx",
+   "phase": "morning",
+   "text": "The Secret Service counter-drone (C-UAS) detection system is found to be inoperable; the operator troubleshoots with the vendor for hours.",
+   "who": "USSS C-UAS operator",
+   "where": "USSS Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 22"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. iii"
+    },
+    {
+     "id": "OIG26",
+     "loc": "pp. 14-16"
+    }
+   ]
+  },
+  {
+   "id": "am-gates",
+   "date": "2024-07-13",
+   "time": "12:30:00",
+   "precision": "minute",
+   "phase": "morning",
+   "text": "Site opens to staff and vendors (12:30); magnetometers open to the public at 13:00. About 15,000 attend; temperatures near 95 F.",
+   "who": "USSS",
+   "where": "Butler Farm Show",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 19, 23"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 5"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. iii"
+    }
+   ]
+  },
+  {
+   "id": "pm-rifle",
+   "date": "2024-07-13",
+   "time": "13:30:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "At home, Crooks' father gives him the rifle (legally transferred to him the year before); Crooks says he is going to the local range. He leaves about 13:45.",
+   "who": "Crooks; his father",
+   "where": "Crooks home, Bethel Park",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 25; App. V p. 194 and fn. 55"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": ""
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks"
+    }
+   ],
+   "note": "The Task Force notes it was misreported that Crooks 'took' his father's gun."
+  },
+  {
+   "id": "pm-ammo",
+   "date": "2024-07-13",
+   "time": "13:47:00",
+   "time_end": "13:55:00",
+   "precision": "range",
+   "phase": "afternoon",
+   "text": "Crooks buys 50 rounds of Hornady .223 Remington full-metal-jacket ammunition at a store in Bethel Park, on his way to Butler.",
+   "who": "Crooks",
+   "where": "Bethel Park, PA (store not named in the official record)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 25 (between 1:47 and 1:55 pm); p. 144; App. V p. 194 (13:54)"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "about 25 minutes after 1:30 pm"
+    }
+   ]
+  },
+  {
+   "id": "pm-staging",
+   "date": "2024-07-13",
+   "time": "15:37:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Crooks' phone location data puts him in the vicinity of the 'staging location'.",
+   "who": "Crooks",
+   "where": "near the rally site",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 194 (PSP)"
+    }
+   ]
+  },
+  {
+   "id": "pm-arrive",
+   "date": "2024-07-13",
+   "time": "15:48:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Crooks arrives back near the Butler Farm Show grounds and parks.",
+   "who": "Crooks",
+   "where": "near the AGR complex (car later found on Whitestown Road)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 25 (3:48)"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. iii (3:49)"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek: approximately 3:45"
+    }
+   ],
+   "alt": [
+    {
+     "time": "15:45:00",
+     "src": "FBI-0729"
+    },
+    {
+     "time": "15:49:00",
+     "src": "IRP"
+    }
+   ]
+  },
+  {
+   "id": "pm-drone",
+   "date": "2024-07-13",
+   "time": "15:51:00",
+   "time_end": "16:02:52",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Crooks flies a DJI drone (logged as flight #17) for 11 min 52 s, about 200 yards from the grounds, live-streaming to his controller; its camera could view the stage and the AGR roof. The Secret Service counter-drone system is down and never detects it.",
+   "who": "Crooks",
+   "where": "near the Butler Farm Show",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 149 (flight #17, 3:51 pm, 11 min 52 s); p. 23"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek: 3:51-4:02 pm"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "3:51, ~200 yards, live streaming"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 12: 3:51-4:00, 471 yards from the stage; p. 15: 102 ft altitude"
+    }
+   ],
+   "note": "DHS OIG gives 3:51-4:00 ('almost 9-minute flight'); the FBI lab data (via the Task Force) gives 11 min 52 s. End time 16:02:52 = 15:51:00 + 11:52 (estimated)."
+  },
+  {
+   "id": "pm-drive",
+   "date": "2024-07-13",
+   "time": "16:02:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "After the drone flight Crooks leaves in his car and drives around the area for a while.",
+   "who": "Crooks",
+   "where": "vicinity",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks"
+    }
+   ]
+  },
+  {
+   "id": "pm-cs3-off",
+   "date": "2024-07-13",
+   "time": "16:19:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "One of the three local snipers in the AGR building (Beaver ESU team leader) goes off shift and leaves.",
+   "who": "Beaver ESU sniper team leader",
+   "where": "AGR building",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. iii"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 28 ('1619')"
+    }
+   ]
+  },
+  {
+   "id": "pm-tfr",
+   "date": "2024-07-13",
+   "time": "16:20:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "FAA temporary flight restriction over the Farm Show begins (planned 16:20-18:15).",
+   "who": "FAA / USSS",
+   "where": "Butler Farm Show",
+   "status": "documented",
+   "src": [
+    {
+     "id": "OIG26",
+     "loc": "p. 12 fn. 17; App. E p. 52"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 194"
+    }
+   ]
+  },
+  {
+   "id": "pm-trump-lands",
+   "date": "2024-07-13",
+   "time": "16:25:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Trump lands in Pittsburgh; the motorcade leaves the airport at 16:27.",
+   "who": "Trump; USSS detail",
+   "where": "Pittsburgh airport",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. iv"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 24 (left airport 4:27)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1626-text",
+   "date": "2024-07-13",
+   "time": "16:26:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "The departing Beaver ESU sniper texts the two snipers still in the AGR building that someone had 'snuck in and parked by our cars' and was sitting on a picnic table about 50 yards to the right of the exit, having seen him carry his rifle to his car.",
+   "who": "Beaver ESU sniper team leader",
+   "where": "AGR parking lot",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 74"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. iv; p. 8 fn. 27-28"
+    },
+    {
+     "id": "GAO25",
+     "loc": "p. 12"
+    }
+   ],
+   "note": "FBI later found digital evidence that Crooks was near the airstrip, about half a mile away, at 4:26 pm (FBI-0828); whether the person in this text was Crooks is unresolved (the IRP says 'potentially')."
+  },
+  {
+   "id": "pm-1626-crooks",
+   "date": "2024-07-13",
+   "time": "16:26:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "FBI digital-evidence review places Crooks near the Farm Show airstrip, walking past a row of vendors outside the secure perimeter, about half a mile from the AGR grounds (the IRP cites CNN video of him in the vendor area).",
+   "who": "Crooks",
+   "where": "vendor row by the airstrip",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 25"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. v"
+    }
+   ]
+  },
+  {
+   "id": "pm-cuas-up",
+   "date": "2024-07-13",
+   "time": "16:29:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Counter-drone system working again after an ethernet cable is replaced (operator notifies the detail at 16:33). It records no alerts before the shots.",
+   "who": "USSS C-UAS operator",
+   "where": "USSS Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "OIG26",
+     "loc": "p. 16 (4:20 fix, 4:29 on)"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. v (4:33)"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 23"
+    }
+   ]
+  },
+  {
+   "id": "pm-cs-up",
+   "date": "2024-07-13",
+   "time": "16:30:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "The two two-man Secret Service counter-sniper teams take position on the two barn roofs behind the stage: Hercules 1 on the south barn, Hercules 2 on the north barn.",
+   "who": "USSS counter-snipers",
+   "where": "barn roofs behind the stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "p. 7; App. A p. v"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 51"
+    }
+   ],
+   "alt": [
+    {
+     "time": "17:00:00",
+     "src": "HTF p. 20 (team leader recalled about 5:00 pm)"
+    }
+   ]
+  },
+  {
+   "id": "pm-qrf-sees",
+   "date": "2024-07-13",
+   "time": "16:30:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "A Butler ESU operator by the north barn (facing the AGR building) notices Crooks sitting on a short concrete wall outside the AGR building, away from the crowd and looking at the sniper windows.",
+   "who": "Butler ESU operator ('Op. 2' / 'Butler QRF officer')",
+   "where": "AGR complex, seen from near the north barn",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. v"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 26 (4:30-5:00)"
+    }
+   ]
+  },
+  {
+   "id": "pm-car-trips",
+   "date": "2024-07-13",
+   "time": "16:44:00",
+   "time_end": "17:47:00",
+   "precision": "range",
+   "phase": "afternoon",
+   "text": "Crooks returns to his car (parked on Whitestown Road near AGR) several times; the car holds two improvised explosive devices and the drone.",
+   "who": "Crooks",
+   "where": "Whitestown Road",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 40 (FBI timeline)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1650",
+   "date": "2024-07-13",
+   "time": "16:50:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "The Butler ESU sniper inside the AGR building sees Crooks walking around, looking up at his window, then stepping in under it against the wall out of sight.",
+   "who": "Butler ESU sniper (AGR)",
+   "where": "AGR building exterior",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. v"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 27 ('slightly prior to 5:00')"
+    }
+   ]
+  },
+  {
+   "id": "pm-1700",
+   "date": "2024-07-13",
+   "time": "17:00:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "Three local officers have independently noticed Crooks by about this time. Separately, a PSP trooper reports several people loitering near the northern fence line (two men in red and yellow shirts).",
+   "who": "local officers; PSP",
+   "where": "AGR side of the site",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 25; App. V p. 195"
+    }
+   ]
+  },
+  {
+   "id": "pm-1710",
+   "date": "2024-07-13",
+   "time": "17:10:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "Crooks walks past an AGR building looking up at the second-floor sniper windows; the Beaver ESU sniper calls out that he is back and has a rangefinder. HSGAC counts this as the first confirmed law-enforcement sighting, 1 h 1 min before the shooting.",
+   "who": "Beaver ESU sniper (asst. team lead) and Butler ESU sniper",
+   "where": "AGR building",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 75"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 29; App. V p. 195"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "~5:10"
+    }
+   ],
+   "note": "The Beaver sniper later recalled first seeing the rangefinder after 5:30; the Task Force notes the 5:15 texts already mention it."
+  },
+  {
+   "id": "pm-1714-photos",
+   "date": "2024-07-13",
+   "time": "17:14:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "The Beaver ESU sniper photographs Crooks twice (from behind, then side-on) as he sits on a 2.5-3 ft concrete wall at the south-west corner of the AGR building, scrolling his phone, directly below the sniper.",
+   "who": "Beaver ESU sniper (asst. team lead)",
+   "where": "low wall, SW corner of the 2nd AGR building",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 28-29; App. V p. 195"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 75"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "~5:14"
+    }
+   ]
+  },
+  {
+   "id": "pm-1715-texts",
+   "date": "2024-07-13",
+   "time": "17:15:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "The Butler ESU sniper texts a Butler ESU operator by the north barn: long hair, gray T-shirt, white/khaki shorts, by the AGR building - 'He has a range finder.' The operator does not see the texts until about 17:40.",
+   "who": "Butler ESU sniper -> Butler ESU operator",
+   "where": "AGR building -> north barn",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 29-30, 33; App. V p. 195"
+    }
+   ]
+  },
+  {
+   "id": "pm-bike",
+   "date": "2024-07-13",
+   "time": "17:25:00",
+   "precision": "approx",
+   "phase": "afternoon",
+   "text": "The Beaver sniper photographs a bicycle and backpack under a tree by a picnic table; the FBI later establishes they were not Crooks'.",
+   "who": "Beaver ESU sniper",
+   "where": "AGR grounds",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 31 (~5:25); App. V p. 195 (17:28)"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "items not Crooks'"
+    }
+   ],
+   "alt": [
+    {
+     "time": "17:28:00",
+     "src": "HTF App. V"
+    }
+   ]
+  },
+  {
+   "id": "pm-rangefinder",
+   "date": "2024-07-13",
+   "time": "17:25:00",
+   "time_end": "17:32:00",
+   "precision": "range",
+   "phase": "afternoon",
+   "text": "Crooks is watched through binoculars: browsing news on his phone, then putting it away and looking through a rangefinder toward the stage.",
+   "who": "Crooks; Beaver ESU sniper",
+   "where": "next to the AGR building",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. v (5:25-5:30)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 75 (5:32)"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "~5:32"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 30-31"
+    }
+   ]
+  },
+  {
+   "id": "pm-motorcade",
+   "date": "2024-07-13",
+   "time": "17:33:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Trump's motorcade arrives; he goes to the hold tent and meets supporters backstage.",
+   "who": "Trump; USSS detail",
+   "where": "Butler Farm Show, backstage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 24; App. V p. 196"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vi"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 5 (~5:30)"
+    }
+   ],
+   "note": "DHS OIG: about an hour late (OIG26 p. 52)."
+  },
+  {
+   "id": "pm-1738-text",
+   "date": "2024-07-13",
+   "time": "17:38:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "The Beaver sniper sends the two photos to the local sniper group text: 'Kid learning [lurking] around building we are in. AGR I believe it is. I did see him with a rangefinder looking towards stage... If you wanna notify SS snipers... I lost sight of him...' A Butler Township patrolman gets it and tells the Secret Service post-stander at the Brady Paul Lane gate.",
+   "who": "Beaver ESU sniper; local snipers; BTPD patrolman",
+   "where": "AGR building; motorcade gate",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 33-35; App. V p. 196"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 75-76 (scan of the texts)"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vi"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "~5:38"
+    }
+   ],
+   "alt": [
+    {
+     "time": "17:34:00",
+     "src": "HTF App. V p. 196 (photos sent to Butler ESU CAT members)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1740",
+   "date": "2024-07-13",
+   "time": "17:40:00",
+   "precision": "minute",
+   "phase": "afternoon",
+   "text": "Local sniper team leader replies 'Call it in to command and have a uniform check it out.' The Butler ESU operator phones the AGR sniper (call log 17:39) and says he saw Crooks heading toward the Sheetz.",
+   "who": "Butler ESU sniper team leader; Butler ESU operator",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 76 (scan)"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 33; App. V p. 196"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vi"
+    }
+   ]
+  },
+  {
+   "id": "pm-1742-radio",
+   "date": "2024-07-13",
+   "time": "17:42:58",
+   "precision": "second",
+   "clock": "radio log (Ops-4)",
+   "phase": "search",
+   "text": "First radio call: the Beaver sniper reports on the local ESU channel a young white male with long hair lurking around the AGR building, seen with a rangefinder sighting the stage, now out of sight, plus the unattended bike and backpack. The ESU commander acknowledges and says someone will be sent.",
+   "who": "Beaver ESU sniper; Butler ESU commander",
+   "where": "AGR building / local command trailer",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. vi"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 76-77"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 fig. 15"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 196"
+    }
+   ]
+  },
+  {
+   "id": "pm-1744",
+   "date": "2024-07-13",
+   "time": "17:44:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The ESU commander phones the PSP sergeant in the Secret Service Security Room, who passes it on aloud to the Security Room SAIC (told: outside the perimeter). HSGAC calls this the first confirmed communication to the Secret Service, about 27 minutes before the shooting.",
+   "who": "Butler ESU commander; PSP sergeant; USSS Security Room SAIC",
+   "where": "local trailer -> USSS Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 77"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vii"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 35"
+    }
+   ]
+  },
+  {
+   "id": "pm-1745",
+   "date": "2024-07-13",
+   "time": "17:45:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The Butler ESU sniper team leader texts the description and photos to the Secret Service counter-sniper team leader on the south barn (Hercules 1). The commander radios 'PSP and Sheriffs should be en route'; a sheriff's deputy broadcasts a look-out on the sheriff's channel.",
+   "who": "local sniper TL -> USSS CS TL; ESU commander; sheriff's deputy",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 77-78"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vii"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 5"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 36; App. V p. 197"
+    }
+   ]
+  },
+  {
+   "id": "pm-1746",
+   "date": "2024-07-13",
+   "time": "17:46:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The USSS counter-sniper team leader replies 'Roger. I'll notify teams on AGR side.' A sheriff's deputy and PSP troopers start searching.",
+   "who": "USSS CS team leader; PSP; sheriff's deputy",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 197; p. 39"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 78"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. vii"
+    }
+   ]
+  },
+  {
+   "id": "pm-1748",
+   "date": "2024-07-13",
+   "time": "17:48:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The local sniper team leader confirms on the radio that the Secret Service counter-snipers have been told; a PSP trooper and the Secret Service protective-intelligence agent set out to find Crooks.",
+   "who": "local sniper TL; PSP; USSS PI agent",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. vii"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 197"
+    }
+   ]
+  },
+  {
+   "id": "pm-1749",
+   "date": "2024-07-13",
+   "time": "17:49:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "Photos reach the Security Room (PSP sergeant -> C-UAS agent). Radio traffic adds that he 'had a rangefinder in a backpack, suspicious in nature'.",
+   "who": "PSP sergeant; USSS C-UAS agent",
+   "where": "USSS Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. vii"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 fig. 15"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 198; p. 36 (5:51)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1752",
+   "date": "2024-07-13",
+   "time": "17:52:58",
+   "precision": "second",
+   "clock": "USSS e-mail header",
+   "phase": "search",
+   "text": "The USSS counter-sniper team leader e-mails 'Local CS BOLO' with the two photos to the other three Secret Service counter-snipers. The counter-sniper response agent is also told and starts looking.",
+   "who": "USSS CS team leader; C-UAS agent; CS response agent",
+   "where": "south barn roof; Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 53 (e-mail image, sent 5:52:58 PM)"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 36; App. V p. 198"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A pp. vii-viii"
+    }
+   ],
+   "alt": [
+    {
+     "time": "17:53:00",
+     "src": "ROWE p. 5; HSGAC25 p. 18 (shooter-to-be first read it at 5:53)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1754",
+   "date": "2024-07-13",
+   "time": "17:54:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The ESU commander broadcasts Crooks' description to Butler Township units on traffic posts; an officer answers that a PSP unit is at the water tower and another officer looked but did not see him.",
+   "who": "Butler ESU commander; BTPD",
+   "where": "local radio",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 79"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. viii"
+    }
+   ]
+  },
+  {
+   "id": "pm-1755",
+   "date": "2024-07-13",
+   "time": "17:55:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "Two plainclothes PSP officers at the Sheetz station (about 500 yards north-east of AGR) are sent on foot to the AGR building.",
+   "who": "PSP",
+   "where": "Sheetz -> AGR",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. viii; p. 8 fn. 29"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 78 (5:47)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1756",
+   "date": "2024-07-13",
+   "time": "17:56:00",
+   "precision": "approx",
+   "phase": "search",
+   "text": "Crooks is seen walking near the AGR buildings carrying a backpack.",
+   "who": "Crooks",
+   "where": "AGR buildings",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0729",
+     "loc": "Rojek remarks"
+    },
+    {
+     "id": "GAO25",
+     "loc": "p. 12"
+    }
+   ]
+  },
+  {
+   "id": "pm-1800",
+   "date": "2024-07-13",
+   "time": "18:00:00",
+   "precision": "approx",
+   "phase": "search",
+   "text": "Local law enforcement sees Crooks going into an alcove between the AGR buildings (GAO). PSP troopers arrive at the AGR complex to search (OIG).",
+   "who": "Crooks; PSP",
+   "where": "alcove between AGR buildings",
+   "status": "documented",
+   "src": [
+    {
+     "id": "GAO25",
+     "loc": "p. 12"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 20 fig. 11"
+    }
+   ]
+  },
+  {
+   "id": "pm-1802-radio",
+   "date": "2024-07-13",
+   "time": "18:02:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The Beaver sniper radios that the subject is between the AGR buildings with a backpack and 'just went toward Sheetz'; the OIG calls this an erroneous report that he was moving away. Officers lose sight of him from about 18:02 to 18:08.",
+   "who": "Beaver ESU sniper",
+   "where": "AGR complex",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. ix"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 79-80"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 20 fig. 11"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "lost sight ~6:02-6:08"
+    }
+   ]
+  },
+  {
+   "id": "pm-trump-stage",
+   "date": "2024-07-13",
+   "time": "18:02:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "Trump walks out to the podium.",
+   "who": "Trump",
+   "where": "stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 199 (PSP)"
+    },
+    {
+     "id": "SHRG",
+     "loc": "p. 37 (Sen. Lee: 6:02)"
+    }
+   ],
+   "alt": [
+    {
+     "time": "18:00:00",
+     "src": "ROWE p. 5; HSGAC24 p. 79 (approx.)"
+    },
+    {
+     "time": "18:03:00",
+     "src": "IRP p. 9 and App. A p. ix (approx.)"
+    }
+   ]
+  },
+  {
+   "id": "pm-1803",
+   "date": "2024-07-13",
+   "time": "18:03:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The commander phones the 18:02 report to the PSP sergeant, who tells a trooper 'that guy's back... headed towards the Sheetz'.",
+   "who": "Butler ESU commander; PSP",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. ix"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 80"
+    }
+   ]
+  },
+  {
+   "id": "pm-1804",
+   "date": "2024-07-13",
+   "time": "18:04:00",
+   "precision": "minute",
+   "phase": "search",
+   "text": "The PI agent receives Crooks' photo by text; the sheriff's channel repeats that he is headed toward the Sheetz.",
+   "who": "USSS PI agent; sheriff's deputy",
+   "where": "-",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. ix"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 80"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 199"
+    }
+   ]
+  },
+  {
+   "id": "pm-speech",
+   "date": "2024-07-13",
+   "time": "18:05:00",
+   "precision": "approx",
+   "phase": "speech",
+   "text": "Trump begins speaking.",
+   "who": "Trump",
+   "where": "podium",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 199 (FBI)"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 9 ('by approximately 6:05')"
+    }
+   ]
+  },
+  {
+   "id": "pm-climb",
+   "date": "2024-07-13",
+   "time": "18:05:00",
+   "precision": "approx",
+   "phase": "speech",
+   "text": "Crooks pulls himself up onto the AGR roof using air-conditioning (HVAC) units and a pipe in an alcove / interior courtyard on the north part of the complex, captured on a local business's security camera.",
+   "who": "Crooks",
+   "where": "A/C units in an alcove, north end of the AGR complex",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek: ~6:05, local business video"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "HVAC equipment and a pipe"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 40 and fig. 5"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. ix (6:06)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 23, 80"
+    },
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "A/C unit photo: the tan machine at far right"
+    }
+   ],
+   "alt": [
+    {
+     "time": "18:06:00",
+     "src": "FBI-ABBATE; IRP"
+    }
+   ],
+   "note": "Rep. Higgins re-enacted the climb onto the A/C unit (HTF p. 236). No ladder was used."
+  },
+  {
+   "id": "pm-roofs",
+   "date": "2024-07-13",
+   "time": "18:05:00",
+   "time_end": "18:08:00",
+   "precision": "range",
+   "phase": "speech",
+   "text": "Crooks moves south across several connected AGR roofs (the HSGAC staff counted three roof peaks; he fired from the one nearest the stage), carrying his backpack. Witnesses describe him running and walking; 'crawling' is not in the official record.",
+   "who": "Crooks",
+   "where": "AGR roofs, north -> south",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "6:05-6:08, local business video, dash-cam and body-cam"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 57, 80"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 43 (detective: running north to south)"
+    }
+   ]
+  },
+  {
+   "id": "pm-0606-picnic",
+   "date": "2024-07-13",
+   "time": "18:06:00",
+   "precision": "approx",
+   "phase": "speech",
+   "text": "The Beaver sniper recalls seeing Crooks at the picnic table about 18:06-18:07 grab his backpack and run between the buildings. (Recollection; conflicts with the FBI's 18:05 climb time.)",
+   "who": "Beaver ESU sniper",
+   "where": "AGR picnic table",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 38"
+    }
+   ],
+   "note": "Probably earlier than recalled; treat the time as uncertain."
+  },
+  {
+   "id": "pm-3oclock",
+   "date": "2024-07-13",
+   "time": "18:06:00",
+   "time_end": "18:10:00",
+   "precision": "range",
+   "phase": "speech",
+   "text": "A Hercules 2 counter-sniper (north barn) sees two white police vehicles pull into the AGR lot and an officer moving urgently, and radios: 'Security Room from Hercules, locals are working something at the three o'clock, approximately 200 yards out.' The Security Room repeats it to post standers.",
+   "who": "USSS counter-sniper (Hercules 2)",
+   "where": "north barn roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC25",
+     "loc": "p. 18 (between 6:06 and 6:09)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 54, 81"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. x (6:10; first said 9 o'clock, then corrected to 3 o'clock)"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 200 (18:10); p. 70 (~6:09)"
+    }
+   ]
+  },
+  {
+   "id": "pm-0808-roof",
+   "date": "2024-07-13",
+   "time": "18:08:20",
+   "precision": "second",
+   "clock": "radio log",
+   "phase": "speech",
+   "text": "A Butler Township patrolman searching the tree line (100+ yards from the buildings) radios 'someone's on the roof', then 'I have someone on the roof with white shorts'; the ESU commander confirms it is not police.",
+   "who": "BTPD patrolman",
+   "where": "power line / tree line, 100+ yd from the AGR buildings",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. ix (6:08:20)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 81-82 (6:08:32)"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 41-42"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 fig. 15"
+    }
+   ],
+   "alt": [
+    {
+     "time": "18:08:32",
+     "src": "HSGAC24 pp. 81-82"
+    }
+   ]
+  },
+  {
+   "id": "pm-0808-dash",
+   "date": "2024-07-13",
+   "time": "18:08:34",
+   "time_end": "18:08:46",
+   "precision": "second",
+   "clock": "BTPD dash camera (Unit 5-1)",
+   "phase": "speech",
+   "text": "Butler Township dash-cam (unit 5-1) appears to show Crooks traversing the AGR roof (18:08:34-18:08:46).",
+   "who": "Crooks",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 23 fn. 87; p. 57 fn. 271"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "~6:08 dash-cam"
+    }
+   ]
+  },
+  {
+   "id": "pm-0809",
+   "date": "2024-07-13",
+   "time": "18:09:00",
+   "precision": "minute",
+   "phase": "speech",
+   "text": "The patrolman radios 'We got him... he's right straight in front of me by the pine tree standing upwards. He has a backpack', then 'Lost sight of him'. The ESU commander phones the PSP sergeant in the Security Room that the man is on the AGR roof; a PSP car and a Butler Township detective drive from the water tower toward AGR (PSP dash-cam shows Crooks crossing the roof).",
+   "who": "BTPD; Butler ESU commander; PSP",
+   "where": "AGR complex; USSS Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 82"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A pp. ix-x"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 42; App. V p. 200"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 27"
+    }
+   ],
+   "note": "The Security Room SAIC says he never heard 'man on a roof' (HTF p. 104)."
+  },
+  {
+   "id": "pm-0810-surround",
+   "date": "2024-07-13",
+   "time": "18:10:00",
+   "precision": "minute",
+   "phase": "speech",
+   "text": "Sheriff's channel: 'State Police and [Butler Township] units have AGR surrounded. They are looking for him.' Officers run toward the building, some with hands on or drawing pistols; spectators near AGR turn to watch and some run away.",
+   "who": "PSP; BTPD; sheriff",
+   "where": "AGR complex",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 55, 82-84"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 45"
+    }
+   ]
+  },
+  {
+   "id": "pm-0810-detail",
+   "date": "2024-07-13",
+   "time": "18:10:00",
+   "precision": "minute",
+   "phase": "speech",
+   "text": "The Trump detail SAIC sends the site agent to find out what the 3 o'clock issue is; she phones her counterpart in the Security Room (TF: 18:11). The counter-sniper response agent is told by phone that the man is on the AGR roof.",
+   "who": "USSS detail SAIC; site agent; C-UAS agent; CS response agent",
+   "where": "near the stage; Security Room",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 45; App. V p. 201"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 6"
+    }
+   ]
+  },
+  {
+   "id": "pm-0810-cs",
+   "date": "2024-07-13",
+   "time": "18:10:08",
+   "time_end": "18:10:17",
+   "precision": "second",
+   "clock": "BTPD body camera",
+   "phase": "speech",
+   "text": "Body-cam shows the Hercules 1 counter-snipers on the south barn turning to face the AGR building (18:10:08-18:10:17); they set rifles on tripods on the roof peak and search through their scopes.",
+   "who": "USSS Hercules 1 (south barn)",
+   "where": "south barn roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 54, 82"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 49"
+    }
+   ]
+  },
+  {
+   "id": "pm-boost",
+   "date": "2024-07-13",
+   "time": "18:10:30",
+   "precision": "approx",
+   "phase": "speech",
+   "text": "A Butler Township patrolman boosts a Butler Township detective (who had come to the south-east corner of AGR) up to the roof edge. The detective sees Crooks lying prone facing the stage, 5-6 ft away; Crooks turns and points the rifle at him; with only his fingertips on the edge, the detective drops back to the ground. He saw a backpack and spare magazines.",
+   "who": "BTPD detective; BTPD patrolman; Crooks",
+   "where": "edge of the AGR roof (exact spot not documented)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 43-44; App. V p. 201"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 83 (5-6 ft)"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "boosted by another officer"
+    }
+   ],
+   "note": "Time placed between the 18:10 events and the detective's 18:11:03 radio call (estimated). FBI SAC Rojek put this attempt at about 6:09 (FBI-0828); FBI said shots came 25-30 s after the encounter. No ladder was involved in the boost."
+  },
+  {
+   "id": "pm-110303",
+   "date": "2024-07-13",
+   "time": "18:11:03",
+   "precision": "second",
+   "clock": "radio log (Ops-3)",
+   "phase": "speech",
+   "text": "The detective radios: 'He's armed; I saw him, he's laying down.'",
+   "who": "BTPD detective",
+   "where": "ground below the AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 83"
+    },
+    {
+     "id": "SHRG",
+     "loc": "pp. 38, 50 (Abbate: 6:11:03)"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 fig. 15"
+    }
+   ]
+  },
+  {
+   "id": "pm-110309",
+   "date": "2024-07-13",
+   "time": "18:11:09",
+   "precision": "second",
+   "clock": "radio log (Ops-3)",
+   "phase": "speech",
+   "text": "'He's got a long gun.' None of the three local 'long gun' transmissions reaches the Secret Service.",
+   "who": "BTPD detective",
+   "where": "below the AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 25"
+    },
+    {
+     "id": "SHRG",
+     "loc": "p. 50 (Abbate: about 6:11:11)"
+    }
+   ],
+   "alt": [
+    {
+     "time": "18:11:11",
+     "src": "SHRG p. 50"
+    }
+   ]
+  },
+  {
+   "id": "pm-110325",
+   "date": "2024-07-13",
+   "time": "18:11:25",
+   "precision": "second",
+   "clock": "radio log (Ops-4)",
+   "phase": "speech",
+   "text": "ESU commander: 'QRF from command, you need to deploy to the AGR building; [Butler Township] has a male on the roof with a long gun...' The OIG's transcription of this traffic ends '...they have made contact with him. Shots fired!'",
+   "who": "Butler ESU commander",
+   "where": "local command trailer",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. x"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 fig. 15"
+    }
+   ],
+   "note": "HSGAC24 (p. 84) puts the first volley at 'approximately 6:11:25', apparently from the first radio time in the window 6:11:25-6:11:34; the IRP log shows 6:11:25 was this pre-shot call."
+  },
+  {
+   "id": "shot-1",
+   "date": "2024-07-13",
+   "time": "18:11:32",
+   "precision": "approx",
+   "t_rel_s": 0.0,
+   "clock": "radio-log basis (see clock_notes)",
+   "phase": "shooting",
+   "text": "Crooks fires his first shot from a prone position on the AGR roof. The opening volley is three shots; one of them grazes Trump's right ear (which one is not established by the FBI).",
+   "who": "Crooks",
+   "where": "AGR Building 6 roof, peak nearest the stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 201 (18:11:32)"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 6"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "25-30 s after the officer encounter"
+    }
+   ],
+   "alt": [
+    {
+     "time": "18:11:25",
+     "src": "HSGAC24 p. 84 ('approximately'; see note on pm-110325)"
+    },
+    {
+     "time": "18:12:00",
+     "src": "SHRG p. 52 (Sen. Kennedy said 6:12; not a finding)"
+    }
+   ],
+   "note": "Uncertainty about +/-2 s on the radio-log clock: the commander's 18:11:25 call ends with 'shots fired', and the first 'shots fired' call is logged at 18:11:33."
+  },
+  {
+   "id": "shot-2",
+   "date": "2024-07-13",
+   "time": "18:11:32.85",
+   "precision": "relative",
+   "t_rel_s": 0.85,
+   "phase": "shooting",
+   "text": "Second shot, 0.85 s after the first.",
+   "who": "Crooks",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 213 (audio-video lab study)"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 0.85 s (estimated)."
+  },
+  {
+   "id": "radio-shotsfired",
+   "date": "2024-07-13",
+   "time": "18:11:33",
+   "precision": "second",
+   "clock": "radio log (Ops-3)",
+   "phase": "shooting",
+   "text": "First local radio call of shots fired: 'Shots fired; shots fired roof of AGR.'",
+   "who": "local officer",
+   "where": "AGR area",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xi"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 84"
+    }
+   ]
+  },
+  {
+   "id": "trump-down",
+   "date": "2024-07-13",
+   "time": "18:11:33.50",
+   "precision": "relative",
+   "t_rel_s": 1.5,
+   "phase": "shooting",
+   "text": "Within a second or two of the first shots Trump puts his hand to his right ear and goes down behind the podium. Within about 2-3 seconds detail agents rush the stage and cover him with their bodies.",
+   "who": "Trump; USSS detail agents (incl. SAIC and ASAIC of the Trump detail)",
+   "where": "podium",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 6 (within three seconds)"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 50; App. V p. 201"
+    }
+   ],
+   "note": "t_rel_s 1.5 = midpoint of 'a second or two' (estimated). Clock time derived as T0 18:11:32 + 1.50 s (estimated)."
+  },
+  {
+   "id": "shot-3",
+   "date": "2024-07-13",
+   "time": "18:11:33.55",
+   "precision": "relative",
+   "t_rel_s": 1.55,
+   "phase": "shooting",
+   "text": "Third shot, 1.55 s after the first (0.69-0.70 s after the second).",
+   "who": "Crooks",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 213"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 1.55 s (estimated)."
+  },
+  {
+   "id": "shots-4-8",
+   "date": "2024-07-13",
+   "time": "18:11:36.34",
+   "time_end": "18:11:37",
+   "precision": "relative",
+   "t_rel_s": 4.34,
+   "phase": "shooting",
+   "text": "Second volley of five shots at +4.34, +4.60, +4.78, +4.96 and +5.12 s (gaps 0.27, 0.18, 0.18, 0.16 s), fired after the agents had covered Trump; Higgins says Crooks lowered his aim.",
+   "who": "Crooks",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 213-215"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 201 (18:11:36: five more shots)"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 6 (shots 4-8 'over the next several seconds')"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 4.34 s (estimated)."
+  },
+  {
+   "id": "shot-9",
+   "date": "2024-07-13",
+   "time": "18:11:37.89",
+   "precision": "relative",
+   "t_rel_s": 5.89,
+   "phase": "shooting",
+   "text": "A Butler ESU counter-assault team leader, standing in the open field about 50 ft in front of the northernmost barn, fires one round at Crooks through the red-dot sight of his M4-type rifle (about 0.77 s after Crooks' eighth shot). Crooks stops firing and drops below the ridge. Whether this round hit Crooks or his rifle is disputed.",
+   "who": "Butler ESU CAT team leader (local officer)",
+   "where": "field in front of Building 16 (north barn), about 115 yd from Crooks",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 212-217"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 47, 143; App. V pp. 201-202"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 84-85"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 9 fn. 31; App. A p. xii fn. 7"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": "Q&A"
+    }
+   ],
+   "note": "HTF body text says he fired after hearing the first volley of three; his own account (HSGAC24, Higgins) is that he fired right after seeing Crooks' eighth shot. Clock time derived as T0 18:11:32 + 5.89 s (estimated)."
+  },
+  {
+   "id": "shot-10",
+   "date": "2024-07-13",
+   "time": "18:11:47",
+   "precision": "approx",
+   "t_rel_s": 15.5,
+   "phase": "shooting",
+   "text": "The Secret Service counter-sniper on the south barn (Hercules 1) fires one round from his tripod-mounted bolt-action rifle and kills Crooks with a single shot to the head. He had Crooks in his scope for 'mere seconds'; his team leader had just given a wind call.",
+   "who": "USSS counter-sniper (Hercules 1 sergeant-technician)",
+   "where": "south barn roof behind the stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "ROWE",
+     "loc": "p. 6 (15.5 s after the first shot)"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 48-49, 137-138; App. V p. 202 (18:11:47)"
+    },
+    {
+     "id": "SHRG",
+     "loc": "p. 53 (Rowe: within 15.5 s)"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 59"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 9; App. A p. xii (15-16 s)"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": "autopsy: single gunshot wound to the head"
+    }
+   ],
+   "alt": [
+    {
+     "t_rel_s": 15.94,
+     "src": "HTF-HIGGINS p. 218"
+    },
+    {
+     "time": "18:11:40",
+     "src": "HSGAC24 p. 86 (approx.)"
+    }
+   ]
+  },
+  {
+   "id": "cat-stage",
+   "date": "2024-07-13",
+   "time": "18:12:02",
+   "precision": "relative",
+   "t_rel_s": 30,
+   "phase": "aftermath",
+   "text": "Secret Service counter-assault team ('Hawkeye') members are on the stage; at about +33 s agents call 'Hawkeye's here'.",
+   "who": "USSS CAT",
+   "where": "stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 30.00 s (estimated)."
+  },
+  {
+   "id": "radio-down",
+   "date": "2024-07-13",
+   "time": "18:12:11",
+   "precision": "second",
+   "clock": "radio log (Ops-4)",
+   "phase": "aftermath",
+   "text": "'Shooter is down, 10 Sierra 3, shooter is down' (the Beaver sniper in the AGR building); command copies at 18:12:18. ATF critical response starts at 18:12.",
+   "who": "Beaver ESU sniper; Butler ESU commander",
+   "where": "AGR building",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xi"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 86 (6:12)"
+    },
+    {
+     "id": "HTF",
+     "loc": "App. V p. 202"
+    }
+   ]
+  },
+  {
+   "id": "stage-clear",
+   "date": "2024-07-13",
+   "time": "18:12:17",
+   "precision": "relative",
+   "t_rel_s": 45,
+   "phase": "aftermath",
+   "text": "On stage, agents call 'shooter's down' / 'we're good' (+45 s), 'are we good to move' (+47 s), and 'we're clear' repeatedly from about +52 s.",
+   "who": "USSS detail",
+   "where": "stage",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 45.00 s (estimated)."
+  },
+  {
+   "id": "roof-team",
+   "date": "2024-07-13",
+   "time": "18:12:30",
+   "precision": "approx",
+   "phase": "aftermath",
+   "text": "Almost immediately after the fatal shot a local tactical element reaches the AGR roof ('The shooter is down, he's down hard'). A Washington County SWAT operator moves Crooks' rifle about 10 ft from the body and helps flex-cuff him; the detective returns with his patrol rifle and climbs up; on his body-cam a Secret Service agent says the Secret Service counter-snipers fired the fatal shot.",
+   "who": "Butler ESU, Washington SWAT, BTPD detective, USSS agent",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 49-50, 132"
+    }
+   ],
+   "note": "Clock time estimated; record says 'almost immediately'."
+  },
+  {
+   "id": "trump-rises",
+   "date": "2024-07-13",
+   "time": "18:12:32",
+   "precision": "relative",
+   "t_rel_s": 60,
+   "phase": "aftermath",
+   "text": "About a minute after the first shot Trump starts to rise inside the agents' body bunker and is on his feet about 3 s later, asks about his shoes, then raises his fist and shouts 'Fight! Fight!' (on his feet about 20 s).",
+   "who": "Trump; detail agents",
+   "where": "podium",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 50-51"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 60.00 s (estimated)."
+  },
+  {
+   "id": "walk-off",
+   "date": "2024-07-13",
+   "time": "18:12:56",
+   "time_end": "18:13:39",
+   "precision": "relative",
+   "t_rel_s": 84,
+   "phase": "aftermath",
+   "text": "About 1 min 24 s after the first shot the agents start walking Trump off the stage to his armoured SUV (about 34 s); at the SUV he turns to the crowd and raises his fist again. He is inside the SUV about 2 min 7 s after the first shot.",
+   "who": "Trump; detail agents",
+   "where": "stage -> SUV",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. A pp. xii-xiii"
+    },
+    {
+     "id": "GAO25",
+     "loc": "p. 69 (exposed during extraction)"
+    }
+   ],
+   "note": "Clock time derived as T0 18:11:32 + 84.00 s (estimated)."
+  },
+  {
+   "id": "evac",
+   "date": "2024-07-13",
+   "time": "18:14:00",
+   "precision": "minute",
+   "phase": "aftermath",
+   "text": "The motorcade leaves for Butler Memorial Hospital.",
+   "who": "Trump; USSS",
+   "where": "Butler Farm Show -> hospital",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 202"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 9"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 52"
+    }
+   ]
+  },
+  {
+   "id": "ied-scare",
+   "date": "2024-07-13",
+   "time": "18:15:00",
+   "precision": "approx",
+   "phase": "aftermath",
+   "text": "A Washington SWAT operator finds a radio transmitter like a garage-door opener in Crooks' pocket; a bomb squad is called, removes its battery; on a report of a possible IED in the AGR building everyone leaves the roof for about 30 minutes.",
+   "who": "Washington SWAT; Allegheny County bomb squad",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 132-133"
+    }
+   ],
+   "note": "Clock time estimated."
+  },
+  {
+   "id": "pronounced",
+   "date": "2024-07-13",
+   "time": "18:25:00",
+   "precision": "minute",
+   "phase": "aftermath",
+   "text": "A Beaver ESU medic pronounces Crooks dead on the roof.",
+   "who": "Beaver ESU medic",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 132; App. V p. 202"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": "autopsy report"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 86"
+    }
+   ]
+  },
+  {
+   "id": "roof-photo",
+   "date": "2024-07-13",
+   "time": "18:35:00",
+   "precision": "minute",
+   "phase": "aftermath",
+   "text": "A Beaver ESU body-cam frame of the roof shows several of Crooks' casings a few feet upslope of where his body came to rest.",
+   "who": "Beaver ESU",
+   "where": "AGR roof",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 230 and fn. 59"
+    }
+   ]
+  }
+ ],
+ "later_events": [
+  {
+   "time": "20:07",
+   "text": "ATF requests a trace of the rifle (result 20:33: sold by a since-closed retailer; 21:15: the purchase form (father, Feb 2013) found).",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 202; p. 133"
+    }
+   ]
+  },
+  {
+   "time": "20:54",
+   "text": "Trump leaves the hospital for the airport.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 202"
+    }
+   ]
+  },
+  {
+   "time": "22:00",
+   "text": "FBI announces it leads the investigation.",
+   "src": [
+    {
+     "id": "FBI-0714",
+     "loc": "statement update 10 pm"
+    }
+   ]
+  },
+  {
+   "time": "22:30",
+   "text": "Secret Service hands the site to the FBI.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "App. V p. 203"
+    }
+   ]
+  },
+  {
+   "time": "22:56",
+   "text": "Crooks' father calls 911 saying his son left with his rifle and has not returned.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 134"
+    }
+   ]
+  },
+  {
+   "time": "23:40",
+   "text": "ATF and PSP reach the house; by 23:45 suspected IED parts are found in Crooks' bedroom.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 134-135; App. V p. 203 (23:30)"
+    }
+   ]
+  },
+  {
+   "time": "00:30 (14 Jul)",
+   "text": "Bomb squad finds Crooks' car on Whitestown Road with two IEDs in the trunk, plus a drone and controller.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 135; App. V p. 203"
+    }
+   ]
+  },
+  {
+   "time": "14 Jul",
+   "text": "Autopsy at the Allegheny County ME (HTF p. 137: 09:15; App. V: began 16:05 - conflict).",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 137; App. V p. 203"
+    }
+   ]
+  },
+  {
+   "time": "20 Jul",
+   "text": "FBI completes the final release of the scene (seven days after).",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 137"
+    },
+    {
+     "id": "FBI-0828",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "time": "22 Jul",
+   "text": "Body released to a funeral home (11:00) and later cremated.",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 137; App. V p. 204"
+    }
+   ]
+  }
+ ],
+ "shots": {
+  "analyses": [
+   {
+    "id": "USSS-ROWE",
+    "by": "USSS Acting Director Rowe, written + oral testimony, 30 Jul 2024",
+    "method": "not stated (agency account)",
+    "says": "First volley of three; detail covered Trump within 3 s; shots 4-8 over the next several seconds; counter-sniper's single round 15.5 s after the first shot.",
+    "src": [
+     {
+      "id": "ROWE",
+      "loc": "p. 6"
+     },
+     {
+      "id": "SHRG",
+      "loc": "p. 53"
+     }
+    ],
+    "status": "documented"
+   },
+   {
+    "id": "HTF-APPV",
+    "by": "House Task Force, Appendix V",
+    "method": "cites the 30 Jul 2024 Senate hearing and witness interviews",
+    "says": "18:11:32 three shots (one strikes the ear); 18:11:36 five more shots and the local officer's round; 18:11:47 the USSS round, about 15.5 s after the first shot.",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "App. V pp. 201-202"
+     }
+    ],
+    "status": "documented"
+   },
+   {
+    "id": "HIGGINS",
+    "by": "Rep. Clay Higgins, own 'audio-video lab study' (Additional Views)",
+    "method": "audio/video review; not adopted by the Task Force; the local officer's recollection 'mirrors' it",
+    "says": "Ten shots within a 16 s window; offsets in the table below.",
+    "src": [
+     {
+      "id": "HTF-HIGGINS",
+      "loc": "pp. 212-219"
+     }
+    ],
+    "status": "documented (one member's analysis)"
+   },
+   {
+    "id": "IRP-VIDEO",
+    "by": "Independent Review Panel, from the CNN video",
+    "method": "timing relative to the initial shots as heard on the video",
+    "says": "An initial series of shots; a second series right after the first agents reach Trump; one more shot, the Hercules round, about 15-16 s after the initial shots.",
+    "src": [
+     {
+      "id": "IRP",
+      "loc": "App. A p. xii"
+     }
+    ],
+    "status": "documented"
+   },
+   {
+    "id": "HSGAC-RADIO",
+    "by": "HSGAC interim report",
+    "method": "radio logs of local channels",
+    "says": "Approximately 6:11:25 first volley of three; five more over the next several seconds; USSS shot approximately 6:11:40.",
+    "src": [
+     {
+      "id": "HSGAC24",
+      "loc": "pp. 84-86"
+     }
+    ],
+    "status": "documented",
+    "note": "Probably early by several seconds; see clock notes."
+   }
+  ],
+  "sequence": [
+   {
+    "n": 1,
+    "shooter": "Crooks",
+    "t_rel_s": 0.0,
+    "gap_s": null,
+    "result": "Volley 1. One of shots 1-3 grazed Trump's right ear (HTF, HSGAC, IRP). Higgins attributes it to shot 1; the FBI has not said which round.",
+    "status": "documented",
+    "clock_est": "18:11:32"
+   },
+   {
+    "n": 2,
+    "shooter": "Crooks",
+    "t_rel_s": 0.85,
+    "gap_s": 0.85,
+    "result": "not documented",
+    "status": "documented",
+    "clock_est": "18:11:32.85"
+   },
+   {
+    "n": 3,
+    "shooter": "Crooks",
+    "t_rel_s": 1.55,
+    "gap_s": 0.69,
+    "result": "not documented",
+    "status": "documented",
+    "note": "Higgins prints 0.69 s; 1.55 - 0.85 = 0.70 (rounding).",
+    "clock_est": "18:11:33.55"
+   },
+   {
+    "n": 4,
+    "shooter": "Crooks",
+    "t_rel_s": 4.34,
+    "gap_s": 2.79,
+    "result": "Volley 2 begins after agents covered Trump; not documented which rounds hit whom.",
+    "status": "documented",
+    "clock_est": "18:11:36.34"
+   },
+   {
+    "n": 5,
+    "shooter": "Crooks",
+    "t_rel_s": 4.6,
+    "gap_s": 0.27,
+    "result": "not documented",
+    "status": "documented",
+    "clock_est": "18:11:36.60"
+   },
+   {
+    "n": 6,
+    "shooter": "Crooks",
+    "t_rel_s": 4.78,
+    "gap_s": 0.18,
+    "result": "not documented",
+    "status": "documented",
+    "clock_est": "18:11:36.78"
+   },
+   {
+    "n": 7,
+    "shooter": "Crooks",
+    "t_rel_s": 4.96,
+    "gap_s": 0.18,
+    "result": "not documented",
+    "status": "documented",
+    "clock_est": "18:11:36.96"
+   },
+   {
+    "n": 8,
+    "shooter": "Crooks",
+    "t_rel_s": 5.12,
+    "gap_s": 0.16,
+    "result": "Crooks' last shot.",
+    "status": "documented",
+    "clock_est": "18:11:37.12"
+   },
+   {
+    "n": 9,
+    "shooter": "Butler ESU counter-assault team leader (local officer)",
+    "t_rel_s": 5.89,
+    "gap_s": 0.77,
+    "result": "Disputed. FBI: no forensic evidence it struck Crooks or his rifle; bullet never recovered. The officer says he hit Crooks low on the right; Higgins argues it shattered the buttstock. Crooks stopped firing after it.",
+    "status": "documented",
+    "clock_est": "18:11:37.89"
+   },
+   {
+    "n": 10,
+    "shooter": "USSS counter-sniper, Hercules 1 (south barn)",
+    "t_rel_s": 15.94,
+    "gap_s": 10.05,
+    "result": "Single shot to the head; killed Crooks.",
+    "status": "documented",
+    "note": "USSS/HTF: 15.5 s; IRP: about 15-16 s; Higgins: 15.94 s.",
+    "clock_est": "18:11:47.94"
+   }
+  ],
+  "facts": {
+   "count_crooks": {
+    "value": "8 rounds",
+    "status": "documented",
+    "src": [
+     {
+      "id": "FBI-0828",
+      "loc": "Rojek: all 8 roof casings matched to his rifle"
+     },
+     {
+      "id": "HTF",
+      "loc": "pp. 46, 143"
+     },
+     {
+      "id": "ROWE",
+      "loc": "p. 6"
+     }
+    ]
+   },
+   "count_total": {
+    "value": "10 rounds: 8 by Crooks, 1 by a local officer, 1 by the USSS counter-sniper; FBI matched 10 cartridge cases to the 3 rifles",
+    "status": "documented",
+    "src": [
+     {
+      "id": "FBI-0828",
+      "loc": "Q&A"
+     },
+     {
+      "id": "HTF",
+      "loc": "p. 143"
+     }
+    ]
+   },
+   "casings": {
+    "value": "8 expended .223 Rem/5.56 mm cases on the roof of AGR Building 6 by Crooks' body; 1 in a field by the tents where the local officer fired; 1 by the USSS counter-sniper's perch on the south barn",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 136, 143"
+     }
+    ]
+   },
+   "casings_upslope": {
+    "value": "Several of Crooks' casings lay a few feet higher on the roof than where his body ended up, suggesting he fired from higher up and then slid or moved back",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF-HIGGINS",
+      "loc": "p. 230 (Beaver ESU body-cam, 6:35 pm)"
+     }
+    ],
+    "note": "Higgins' inference; the FBI has published no analysis of casing positions."
+   },
+   "trump": {
+    "value": "Right ear grazed by 'a bullet, whether whole or fragmented into smaller pieces, fired from the subject's weapon'",
+    "status": "documented",
+    "src": [
+     {
+      "id": "FBI-0729",
+      "loc": "Rojek"
+     },
+     {
+      "id": "HTF",
+      "loc": "p. 50"
+     },
+     {
+      "id": "ROWE",
+      "loc": "p. 6 (bullet or bullet fragment)"
+     }
+    ],
+    "note": "The Task Force did not review Trump's medical records (HTF App. V fn. 113)."
+   },
+   "comperatore": {
+    "value": "Corey Comperatore, attendee, killed by Crooks' gunfire; he was standing in a bleacher area",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 50, 148"
+     },
+     {
+      "id": "FBI-0729",
+      "loc": ""
+     }
+    ],
+    "note": "Which round hit him is not documented; PSP leads that death investigation (FBI-0828 Q&A)."
+   },
+   "dutch_copenhaver": {
+    "value": "David Dutch and James Copenhaver, attendees, gravely wounded",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 1, 50"
+     },
+     {
+      "id": "FBI-0729",
+      "loc": ""
+     }
+    ],
+    "note": "Which rounds hit them is not documented; Task Force fig. 8 (p. 54) places two unnamed surviving victims in the bleachers on the far (south) side of the stage."
+   },
+   "officers_injured": {
+    "value": "FBI: seven local officers injured, either as a result of the shooting or during the response",
+    "status": "documented",
+    "src": [
+     {
+      "id": "FBI-0729",
+      "loc": "Rojek"
+     }
+    ],
+    "note": "Nature of the injuries not stated."
+   },
+   "fbi_trajectories": {
+    "value": "FBI shooting reconstruction (lab report 2024-01571-35): 6 of the 10 trajectories identified, 35 places of impact; all six come from north of the stage, from the AGR direction. Two (T5, T6) passed over the stage: one hit the vinyl cover of a jumbo TV screen trailer behind the right bleacher, the other the barn door of a green warehouse south of the stage and bleachers. Every hole or impact found came from the north except a bullet hole in a hat.",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 144-145, 148"
+     }
+    ],
+    "note": "'Right bleacher' is not defined further (viewpoint not stated)."
+   },
+   "fbi_no_impacts": {
+    "value": "No impacts or fragmentation at the podium, in the bleacher area where Comperatore stood, or on the AGR roof. No trajectories were made for bullets that stopped in bodies.",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "p. 148"
+     }
+    ]
+   },
+   "unrecovered": {
+    "value": "One of Crooks' bullets was never recovered; the local officer's bullet was never recovered or matched to any fragment",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 47, 148"
+     }
+    ]
+   },
+   "projectiles": {
+    "value": "FBI matched two .223 copper jackets to Crooks' rifle; one roof fragment (with Crooks' DNA) is consistent with the USSS rifle's rifling and excluded from the local rifle; one fragment is consistent with Crooks' or the local rifle but not the USSS rifle; two lead .223 cores",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 144, 147"
+     },
+     {
+      "id": "HTF-HIGGINS",
+      "loc": "p. 221"
+     }
+    ]
+   },
+   "hydraulic_line": {
+    "value": "One of Crooks' shots hit a pressurised hydraulic line on a staged rental tractor/heavy equipment",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF-HIGGINS",
+      "loc": "p. 238 (Higgins' preliminary report)"
+     }
+    ],
+    "note": "Stated by Rep. Higgins only; not in the FBI findings summarised by the Task Force."
+   },
+   "cs_north_barn": {
+    "value": "A Hercules 2 counter-sniper on the north barn heard 'whip-like cracks' so close he thought his partner was hit; his partner heard them on his right (about 6 ft apart)",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HSGAC24",
+      "loc": "pp. 59-60"
+     }
+    ],
+    "note": "HSGAC could not confirm any round passed them."
+   },
+   "crooks_wound": {
+    "value": "Single gunshot wound: entry upper left lip, exit right side of the neck; track downward, backward and rightward. Patterned abrasion beside the exit consistent with the rifle buttstock; fragments re-entered the upper right back (one re-entry, two exits); a copper jacket fragment recovered there. Wounds consistent with a high-velocity bullet from a distance; all reviewable evidence consistent with the USSS round.",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 137-138"
+     },
+     {
+      "id": "FBI-0828",
+      "loc": "Rojek"
+     }
+    ]
+   },
+   "buttstock": {
+    "value": "Rear of Crooks' Magpul stock broken along the cheek piece; lead traces on the break. PSP's shooting report attributes it to the USSS bullet after it passed through Crooks' head; Higgins argues the local officer's round; the FBI planned to rebuild the stock (not done by Dec 2024).",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 143, 147"
+     },
+     {
+      "id": "HTF-HIGGINS",
+      "loc": "pp. 221-225"
+     }
+    ]
+   },
+   "cs_view": {
+    "value": "Through his scope the counter-sniper saw only the tops of Crooks' shoulders and head low on the peak and the rifle on Crooks' right shoulder, still aimed out; after the shot Crooks disappeared and did not come back",
+    "status": "documented",
+    "src": [
+     {
+      "id": "HTF",
+      "loc": "pp. 48-49"
+     }
+    ]
+   },
+   "rowe_reenactment": {
+    "value": "A USSS reenactment found a five-inch rise in the middle of the roof that Crooks had to fire over; from the counter-snipers' side only the crown of his head was visible",
+    "status": "documented",
+    "src": [
+     {
+      "id": "SHRG",
+      "loc": "p. 15 (Rowe exhibits)"
+     }
+    ]
+   }
+  },
+  "not_documented": [
+   "Which of Crooks' rounds hit Trump (beyond 'one of the first three'), Comperatore, Dutch or Copenhaver.",
+   "Paths of the rounds that struck people (the FBI does not build trajectories for bullets stopped in bodies).",
+   "Exactly where Comperatore, Dutch and Copenhaver were (the Task Force figure gives approximate bleacher positions; the two surviving-victim markers are not named).",
+   "The fate of Crooks' one unrecovered bullet and of the local officer's bullet.",
+   "Whether the local officer's round hit Crooks or his rifle (FBI: no forensic evidence that it did).",
+   "The absolute clock time of the first shot to better than about +/-2 s, and a common time base across radio, video and phone records.",
+   "Magazine count/capacity and which sight Crooks used (the rifle carried an enclosed red-dot type optic and flip-up iron sights).",
+   "Rifle barrel length (not published).",
+   "Rangefinder make/model, and whether it was recovered.",
+   "The exact position and order of Trump's head turn at the moment of the first shot (not in official reports)."
+  ]
+ },
+ "weapons": {
+  "crooks_rifle": {
+   "value": "DPMS Panther Arms A-15 (AR-15 type), 5.56x45 mm / .223 Remington, semi-automatic; Aero Precision Atlas R-One rail/handguard, 'AEMS' optic on the rail, Magpul collapsible stock",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "captions"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "DPMS AR-15 style, 5.56 mm, collapsible stock"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 132, 143"
+    }
+   ]
+  },
+  "crooks_rifle_history": {
+   "value": "Bought legally by Crooks' father in February 2013 from a retailer that has since closed; legally transferred to Crooks in 2023 (father told agents he sold it to him for $500); father handed it to him about 13:30 on 13 July",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 25, 133, 135; App. V p. 202"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": ""
+    }
+   ]
+  },
+  "crooks_sights": {
+   "value": "Optic: an enclosed reflex sight marked 'AEMS' (serial on the housing) - FBI lists 'AEMS optics attached to rail'. Flip-up rear sight on the receiver and flip-up front sight near the end of the handguard are both visible, standing up, in the FBI lab photo. No magnifying scope.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "caption + photo extended-rifle-pic.jpg"
+    }
+   ],
+   "note": "That 'AEMS' is the Holosun AEMS red-dot sight is my identification from the marking (estimated). Which sight Crooks used, and whether the flip-ups were raised on the roof, is not documented."
+  },
+  "crooks_rifle_length": {
+   "value": "About 36.5 in overall as photographed (stock position as in the photo)",
+   "status": "measured",
+   "src": [
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "extended-rifle-pic.jpg: 3222 px at 88.3 px/in on the FBI scale (28 inch ticks, 1.7 px rms)"
+    }
+   ],
+   "note": "Barrel length is not documented. Muzzle device: bird-cage style flash hider (photo). Angled fore-grip on the handguard (photo)."
+  },
+  "crooks_rifle_function": {
+   "value": "Test-fired by the FBI lab: fully operational",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0828",
+     "loc": "Rojek"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 143"
+    }
+   ]
+  },
+  "crooks_magazines": {
+   "value": "The detective saw spare magazines with Crooks; the FBI examined magazines collected at the scene",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 44, 144"
+    }
+   ],
+   "note": "Number and capacity not documented."
+  },
+  "crooks_ammo": {
+   "value": "50 rounds of Hornady .223 Remington FMJ bought on 13 July in Bethel Park; ammunition examined by the FBI included Federal .223, AAC 5.56 NATO and Hornady .223 headstamps",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 25, 144; App. V p. 194"
+    }
+   ],
+   "note": "Which headstamps were Crooks' (beyond the Hornady purchase) is not stated."
+  },
+  "local_officer_rifle": {
+   "value": "M4-type AR-15 patrol/SWAT rifle, EOTech non-magnified red-dot sight; Hornady 5.56 62 gr TAP Barrier load (28 rounds alternating bonded/hollow-point in a 30-round magazine); fired standing, unsupported",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 217-218, 228"
+    }
+   ],
+   "note": "Per Higgins' interviews."
+  },
+  "usss_rifle": {
+   "value": "Bolt-action .300 Win Mag sniper rifle on a tripod, high-magnification scope; 210 gr Berger VLD or Sierra HPBT bullet (Black Hills load, Hornady case)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 218, 228-230"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 54 (tripods, rifle scopes)"
+    }
+   ],
+   "note": "Calibre and bullet per Higgins; USSS has not published its rifle."
+  }
+ },
+ "kit": {
+  "rangefinder": {
+   "value": "Seen by several officers using a rangefinder toward the stage (about 17:25-17:32); a 17:49 radio call says he had it in a backpack",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 29-31"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. v"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26"
+    }
+   ],
+   "note": "Model and recovery not documented."
+  },
+  "drone": {
+   "value": "Commercial DJI drone with paired controller, camera tilts, 8x zoom; 13 flights logged on the controller; the 13 July flight (#17) began 15:51 and lasted 11 min 52 s; no images from 13 July; no memory card; live-streamed to the controller; found in his car",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 23, 149"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": "no memory card"
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": "live streaming"
+    }
+   ],
+   "note": "Model not documented. OIG 3D model: about 102 ft altitude, 471 yd from the stage (OIG26 pp. 12, 15)."
+  },
+  "ieds": {
+   "value": "Two complete IEDs in the car trunk (ammunition cans with AlphaFire wireless receivers, electric matches, ammonium nitrate + nitromethane + smokeless powder main charge) and a partly built third in his bedroom; all three receivers paired to a transmitter found in his pocket; receivers and transmitter switched off. FBI: anyone within about 10 ft would have been killed",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 135, 145-148"
+    },
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "trunk photo"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": ""
+    }
+   ]
+  },
+  "transmitter": {
+   "value": "Hand-held remote transmitter (like a garage-door opener) with a 9 V battery, set to off, in Crooks' pocket",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 132, 146"
+    }
+   ]
+  },
+  "backpack": {
+   "value": "SwissGear backpack (bought 10 July); carried to the roof; recovered on site with the rifle, which the FBI shows broken into upper and lower halves 'as was likely done for transport'",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 17"
+    },
+    {
+     "id": "FBI-PHOTOS",
+     "loc": "rifle-backpack.jpg"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": ""
+    }
+   ]
+  },
+  "clothing": {
+   "value": "Long hair; gray T-shirt; light shorts (described as white or khaki)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 28, 33, 41-43"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 26 (white shorts)"
+    }
+   ],
+   "note": "T-shirt print visible in the sniper's photos (HSGAC24 p. 53)."
+  },
+  "ladder": {
+   "value": "5.5-ft (5 ft 5 in) ladder bought 09:26 on 13 July; not brought to Butler; not used",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 25; App. V p. 192"
+    },
+    {
+     "id": "FBI-0729",
+     "loc": ""
+    }
+   ]
+  },
+  "car": {
+   "value": "Parked on Whitestown Road near the front of the AGR complex; he went back to it several times 16:44-17:47; held the two IEDs, drone, controller, a bottle of clear liquid",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 40, 135"
+    }
+   ]
+  },
+  "roof_position": {
+   "value": "Prone on the roof of AGR Building 6, on the peak closest to the stage (the southernmost part of the complex), a few feet back from the ridge so that little of him showed; rifle on his right shoulder; casings and backpack with him",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 44, 48, 143"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 57"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. B note"
+    },
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 213, 236-237"
+    }
+   ]
+  }
+ },
+ "distances": [
+  {
+   "what": "Crooks' firing position to Trump at the podium",
+   "value": 155,
+   "unit": "yd",
+   "how": "DHS OIG 3D model of the site (measured with 3D modelling software)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "OIG26",
+     "loc": "p. 33 fig. 17"
+    }
+   ]
+  },
+  {
+   "what": "AGR roof to where Trump was speaking",
+   "value": 150,
+   "unit": "yd",
+   "approx": true,
+   "how": "not stated",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 76"
+    }
+   ]
+  },
+  {
+   "what": "Crooks to his target",
+   "value": 150,
+   "unit": "yd",
+   "approx": false,
+   "how": "Rep. Higgins' own investigation (method not stated)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 213"
+    }
+   ]
+  },
+  {
+   "what": "AGR roof to the former president",
+   "value": "less than 200",
+   "unit": "yd",
+   "how": "not stated",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 1"
+    }
+   ]
+  },
+  {
+   "what": "gunman on the rooftop to the stage (senator's question)",
+   "value": 136,
+   "unit": "yd",
+   "how": "not stated; said by Sen. Mike Lee",
+   "status": "documented (statement, not a finding)",
+   "src": [
+    {
+     "id": "SHRG",
+     "loc": "p. 38"
+    }
+   ]
+  },
+  {
+   "what": "Crooks to Trump (senator's question)",
+   "value": "about 140-150",
+   "unit": "yd",
+   "how": "not stated; said by Sen. John Kennedy",
+   "status": "documented (statement, not a finding)",
+   "src": [
+    {
+     "id": "SHRG",
+     "loc": "p. 52"
+    }
+   ]
+  },
+  {
+   "what": "USSS counter-sniper (south barn) to Crooks, the fatal shot",
+   "value": 195,
+   "unit": "yd",
+   "how": "Rep. Higgins (method not stated)",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 218"
+    }
+   ]
+  },
+  {
+   "what": "Hercules 1 counter-snipers to the AGR building",
+   "value": "approximately 200",
+   "unit": "yd",
+   "how": "not stated",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC25",
+     "loc": "p. 21"
+    }
+   ]
+  },
+  {
+   "what": "counter-sniper team leader's wind call",
+   "value": "~200",
+   "unit": "yd",
+   "how": "his own estimate ('at 200 yards it's minimal')",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 59"
+    }
+   ]
+  },
+  {
+   "what": "north-barn counter-sniper's radio call on the AGR activity",
+   "value": "approximately 200",
+   "unit": "yd",
+   "how": "by eye, in the radio call",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 54"
+    }
+   ]
+  },
+  {
+   "what": "local officer (in front of Building 16) to Crooks",
+   "value": "approximately 115",
+   "unit": "yd",
+   "how": "from X marks the officer drew on a map in his Task Force interview",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 214"
+    }
+   ]
+  },
+  {
+   "what": "local officer to the AGR building",
+   "value": "about 100",
+   "unit": "yd",
+   "how": "Higgins' preliminary report",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "p. 237"
+    }
+   ]
+  },
+  {
+   "what": "detective's face to Crooks when boosted up",
+   "value": "5 to 6",
+   "unit": "ft",
+   "how": "detective's statement to PSP",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 83"
+    }
+   ]
+  },
+  {
+   "what": "patrolman who first saw Crooks on the roof, to the buildings",
+   "value": "100+",
+   "unit": "yd",
+   "how": "his testimony",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 41-42"
+    }
+   ]
+  },
+  {
+   "what": "drone flight from the Farm Show grounds",
+   "value": "approximately 200",
+   "unit": "yd",
+   "how": "FBI, from the drone's flight data",
+   "status": "documented",
+   "src": [
+    {
+     "id": "FBI-0729",
+     "loc": ""
+    },
+    {
+     "id": "FBI-ABBATE",
+     "loc": ""
+    }
+   ]
+  },
+  {
+   "what": "drone's farthest point from the stage / altitude",
+   "value": "471 yd / 102 ft",
+   "unit": "",
+   "how": "DHS OIG 3D model from FBI flight data",
+   "status": "documented",
+   "src": [
+    {
+     "id": "OIG26",
+     "loc": "pp. 12, 15"
+    }
+   ]
+  },
+  {
+   "what": "USSS Security Room to the local command trailer",
+   "value": "257 (OIG) / ~270 (IRP)",
+   "unit": "yd",
+   "how": "OIG 3D model; IRP not stated",
+   "status": "documented",
+   "src": [
+    {
+     "id": "OIG26",
+     "loc": "p. 21"
+    },
+    {
+     "id": "IRP",
+     "loc": "p. 8"
+    }
+   ]
+  },
+  {
+   "what": "Sheetz station north-east of AGR",
+   "value": "approximately 500",
+   "unit": "yd",
+   "how": "not stated",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "p. 8 fn. 29"
+    }
+   ]
+  },
+  {
+   "what": "picnic table seen at 16:26 from the AGR exit",
+   "value": "about 50",
+   "unit": "yd",
+   "how": "sniper's text",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 74"
+    }
+   ]
+  },
+  {
+   "what": "rise in the middle of the AGR roof",
+   "value": 5,
+   "unit": "in",
+   "how": "USSS reenactment",
+   "status": "documented",
+   "src": [
+    {
+     "id": "SHRG",
+     "loc": "p. 15"
+    }
+   ]
+  }
+ ],
+ "people": [
+  {
+   "value": "Trump at the podium, facing out from the stage toward the crowd. Taking his straight-ahead view from the podium as 12 o'clock, Crooks was at about 3 o'clock (to his right).",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "p. 11 fn. 35"
+    }
+   ],
+   "who": "Donald J. Trump"
+  },
+  {
+   "value": "Stage set up just north-west of the two barns, with risers and tents between stage and barns; the general crowd extended north-west. Campaign build-out included stage, podium, bleachers and video screens.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "App. B note"
+    },
+    {
+     "id": "ROWE",
+     "loc": "p. 5"
+    }
+   ],
+   "who": "stage layout"
+  },
+  {
+   "value": "Detail agents (including the Trump detail SAIC and the ASAIC/second supervisor) rushed the stage within about 2-3 s and formed a body bunker over Trump behind the podium; CAT ('Hawkeye') arrived ~30 s.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 46, 50; App. I"
+    },
+    {
+     "id": "IRP",
+     "loc": "App. A p. xii"
+    }
+   ],
+   "who": "USSS Trump detail / CAT"
+  },
+  {
+   "value": "Hercules 1 (two men: team leader + the sergeant-technician who fired) on the roof of the south barn behind the stage; primary sector 6-9-12 o'clock, but turned to the AGR side about 18:10; tripods on the roof peak, the men standing on the far side of it. HSGAC staff photographed a direct line of sight from the AGR roofs to this position; the team leader said he 'should have line-of-sight' but also 'could not see the actual roof itself'.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "pp. 51, 54, 57-58"
+    },
+    {
+     "id": "HSGAC25",
+     "loc": "pp. 17-21"
+    },
+    {
+     "id": "HTF",
+     "loc": "p. 166 (App. I)"
+    }
+   ],
+   "who": "USSS counter-snipers, Hercules 1"
+  },
+  {
+   "value": "Hercules 2 (two men) on the roof of the north barn ('stage right'); responsible for the AGR side (12-3 o'clock per the Task Force, 12-3-6 per HSGAC), but a tree just south of the AGR property (the H2 sniper spoke of several trees at 3-4 o'clock) hid almost all of the easternmost part of the roof where Crooks crossed and fired.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HSGAC24",
+     "loc": "p. 51"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 67-69"
+    },
+    {
+     "id": "SHRG",
+     "loc": "p. 59"
+    },
+    {
+     "id": "HSGAC25",
+     "loc": "pp. 20-21"
+    }
+   ],
+   "who": "USSS counter-snipers, Hercules 2"
+  },
+  {
+   "value": "Two local snipers inside the AGR building behind 2nd-floor windows (one Butler ESU, one Beaver ESU assistant team lead; a third, the Beaver team lead, left at 16:19), overwatching the risers, stage and crowd, sitting several feet back from the windows and looking through scopes, so they could not easily see most of the AGR rooftops or the ground right below them; local tactical units understood the AGR complex itself to be outside their area of responsibility.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "p. 7 fn. 23; App. A pp. iii, v"
+    },
+    {
+     "id": "HTF",
+     "loc": "pp. 19, 27-28, 55, 60"
+    },
+    {
+     "id": "HTF-INT",
+     "loc": "p. 17"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 23 map (LS)"
+    }
+   ],
+   "who": "local snipers, AGR building"
+  },
+  {
+   "value": "Butler ESU sniper team leader and other local snipers in the grandstand/'horse stadium' area on the opposite side of the stage from AGR; one had a line of sight to Crooks' roof but stayed on his sector.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 19, 66"
+    },
+    {
+     "id": "HSGAC25",
+     "loc": "p. 21"
+    }
+   ],
+   "who": "local snipers, grandstands"
+  },
+  {
+   "value": "Butler ESU counter-assault/QRF team behind the barns on the east side; the team leader who fired was in the field about 50 ft in front of Building 16, the northernmost barn; an ESU operator by the north barn had watched Crooks since about 16:30.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 16; App. V p. 195"
+    },
+    {
+     "id": "HTF-HIGGINS",
+     "loc": "pp. 212-214"
+    }
+   ],
+   "who": "Butler ESU CAT/QRF"
+  },
+  {
+   "value": "PSP troopers and sheriff's deputies at four posts along the double fence between AGR and the rally (cars parked between the fences); no officer posted in the AGR lot or road.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 56-57"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 31 fig. 16"
+    }
+   ],
+   "who": "PSP / Butler County Sheriff"
+  },
+  {
+   "value": "Butler Township officers on traffic posts and at the water tower east of AGR; one patrolman with a USSS post-stander at the Brady Paul Lane motorcade gate.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 35, 42; App. I"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 79"
+    }
+   ],
+   "who": "Butler Township Police"
+  },
+  {
+   "value": "USSS Security Room in an office building near the Farm Show entrance (north-west); local command trailer south of the stage near the pond.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "IRP",
+     "loc": "pp. 7-8"
+    },
+    {
+     "id": "OIG26",
+     "loc": "p. 21"
+    }
+   ],
+   "who": "command posts"
+  },
+  {
+   "value": "Crooks: prone on the AGR roof peak nearest the stage (see kit.roof_position).",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 44"
+    }
+   ],
+   "who": "Thomas Matthew Crooks (20, Bethel Park, PA)"
+  },
+  {
+   "value": "The Task Force's site figure ('Overall Positioning', fig. 8) marks Comperatore 'when struck by Crooks' at the bleachers on the AGR (north) side of the stage area, between Crooks and the podium, and 'surviving victim 1' and 'surviving victim 2' at the bleachers on the far (south) side of the stage, beyond Trump on the line of fire. The two surviving-victim markers are not named (Dutch or Copenhaver). The FBI says Comperatore was standing in a bleacher area. Copenhaver's own phone video shows the AGR roof.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 54 fig. 8; p. 148"
+    },
+    {
+     "id": "HSGAC24",
+     "loc": "p. 81 fn. 429"
+    }
+   ],
+   "note": "Marker positions are approximate (drawn on an aerial photo).",
+   "who": "victims"
+  },
+  {
+   "value": "Task Force fig. 8 also marks: Crooks where the snipers photographed him (south-west of the AGR building) and at time of death (east part of the southernmost AGR roof); the two AGR-window snipers; a sheriff's deputy and a PSP trooper between the fences; the gate officers used to reach AGR; the fence PSP rammed after the shooting; the PSP car whose camera filmed Crooks (in the AGR east lot, parked once he was known to be on the roof); the Butler ESU officer 'at time of shooting towards Crooks' (field north of the north barn) and 'at time of observing Crooks'; and the two USSS counter-sniper positions on the barns.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "p. 54 fig. 8"
+    }
+   ],
+   "who": "other positions in the Task Force figure"
+  },
+  {
+   "value": "Beaver ESU's figures number the AGR buildings 1-6 from south to north and mark: Crooks first spotted at the south-west corner of building 2 (where both AGR-window snipers were); his last known position and the picnic table with backpack on the west side between buildings 2 and 4/5; 'suspect down' on building 1 (the southernmost, nearest the stage); police ladders used after the incident on the east side.",
+   "status": "documented",
+   "src": [
+    {
+     "id": "HTF",
+     "loc": "pp. 27, 47 figs. 1 and 6"
+    }
+   ],
+   "note": "The FBI calls the building where the casings were found 'AGR Building six' (HTF p. 143); the Beaver ESU numbers that southernmost building '1'. The numbering schemes differ.",
+   "who": "AGR complex (Beaver ESU numbering)"
+  }
+ ],
+ "figures": [
+  {
+   "file": "sources/house-tf-final/pages/fig8_overall_positioning_native.png",
+   "what": "HTF fig. 8 (p. 54): Task Force overall positioning - Trump, Comperatore and the two surviving victims when struck, Crooks, snipers, counter-snipers, local officer who fired, PSP car camera, fences and gate."
+  },
+  {
+   "file": "sources/house-tf-final/pages/fig6_overall_positioning_beaver_0.png",
+   "what": "HTF fig. 6 (p. 47): Beaver ESU map of the AGR complex, buildings 1-6, sniper windows, first sighting, picnic table, suspect down, ladders."
+  },
+  {
+   "file": "sources/house-tf-final/pages/fig1_positions_1710_0.png",
+   "what": "HTF fig. 1 (p. 27): positions at 17:10 (Butler ESU)."
+  },
+  {
+   "file": "sources/house-tf-final/pages/fig9_esu_sightlines_0.png",
+   "what": "HTF fig. 9 (p. 55): local sniper coverage areas and the picnic table (Beaver ESU sketch)."
+  },
+  {
+   "file": "sources/house-tf-final/pages/fig12_usss_cs_los_0.png",
+   "what": "HTF fig. 12 (p. 67): view from the north barn to AGR; arrow marks the tree hiding part of the roof."
+  },
+  {
+   "file": "sources/house-tf-final/pages/fig5_alcove_ac_0.png",
+   "what": "HTF fig. 5 (p. 40): the alcove and A/C units Crooks climbed."
+  },
+  {
+   "file": "sources/fbi/photos/hvac-photo.png",
+   "what": "FBI: the A/C unit used to reach the roof (tan machine, far right)."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p026.png",
+   "what": "HSGAC p. 23: satellite map with A/C unit, likely roof route, firing position, stage, Hercules 1/2, local snipers."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p054.png",
+   "what": "HSGAC p. 51: Butler County ESU site map with all teams."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p061.png",
+   "what": "HSGAC p. 58: view from the northernmost AGR roof back past the firing position to Hercules 1 (red barn)."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p028.png",
+   "what": "HSGAC p. 25: USSS counter-sniper planning grid (north view)."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p079.png",
+   "what": "HSGAC p. 76: 5:38 pm sniper group text with Crooks photos."
+  },
+  {
+   "file": "sources/hsgac-2024-interim/pages/p056.png",
+   "what": "HSGAC p. 53: 5:52:58 pm 'Local CS BOLO' e-mail and photos."
+  },
+  {
+   "file": "sources/dhs-oig-26-13/pages/p037.png",
+   "what": "OIG fig. 17 (p. 33): 3D model, 155 yd from Crooks to Trump."
+  },
+  {
+   "file": "sources/dhs-oig-26-13/pages/p041.png",
+   "what": "OIG fig. 22 (p. 37): 3D model view from Crooks' position to the podium."
+  },
+  {
+   "file": "sources/dhs-oig-26-13/pages/p015.png",
+   "what": "OIG fig. 6 (p. 11): 3D model of the site."
+  },
+  {
+   "file": "sources/dhs-oig-26-13/pages/p024.png",
+   "what": "OIG fig. 11 (p. 20): local search timeline."
+  },
+  {
+   "file": "sources/dhs-oig-26-13/pages/p030.png",
+   "what": "OIG fig. 15 (p. 26): radio transmissions vs. calls/texts reaching USSS."
+  },
+  {
+   "file": "sources/fbi/photos/extended-rifle-pic.jpg",
+   "what": "FBI: Crooks' rifle on a scale (used for the length measurement)."
+  },
+  {
+   "file": "sources/fbi/photos/rifle-backpack.jpg",
+   "what": "FBI: rifle in two halves and the SwissGear backpack."
+  }
+ ]
+}
