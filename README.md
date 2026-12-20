@@ -6,7 +6,10 @@ any position, at any speed, forward or backward, including the shooter's own vie
 actually used. Nothing to play: it is a reconstruction you can inspect. A standalone project: it shares nothing
 with the other games.
 
-Cases: **Dealey Plaza, 22 Nov 1963 (JFK): built.** Data, sources and accuracy notes: `docs/JFK-DATA.md`.
+Cases:
+- **Dealey Plaza, 22 Nov 1963 (JFK).** Data, sources and accuracy notes: `docs/JFK-DATA.md`.
+- **Butler Farm Show, 13 July 2024.** `Play-Butler.cmd`. Data, sources and accuracy notes: `docs/BUTLER-DATA.md`.
+  See *The Butler case* below.
 
 ## Use it
 
@@ -65,7 +68,33 @@ direction of the misses). A line is drawn as the bullet flies and then stays fix
 drives on; a blue outline marks where the car was when that bullet reached it. Points inside the car and on the
 bodies are placed on the stand-ins, so they are approximate (`docs/JFK-DATA.md`).
 
+## The Butler case
+
+`Play-Butler.cmd` (or `Play.cmd Butler`). It opens 20 seconds before the first shot, in the shooter's view from the
+roof of AGR Building 6. The replay runs from 5:10 pm, when police first noticed Thomas Crooks, to 6:14 pm, when the
+motorcade left; `[` and `]` go up to 300x for the long stretch before the shots.
+
+- **The site** is USGS lidar and OpenStreetMap: the AGR complex with its real roof slopes, the three barns, the
+  fences, the trees. The stage, bleachers and screens were temporary and are placed from the reports' photos.
+- **People move on the record**: Crooks from the low wall where he was photographed at 5:14, out of sight, up the
+  air-conditioning units, across the roofs and down prone at the peak; Trump out to the podium, down, up, and off;
+  the south-barn counter-snipers turning to face the AGR building at 6:10:08; the local officer in the field.
+  Where the record has a gap (Crooks between 5:38 and 5:56, for instance) the figure is not shown rather than guessed.
+- **The ten shots** are on the timeline at the times from the only per-shot record. The red lines are only what is
+  documented: the graze to Trump's right ear (one of the first three shots, which one is not established), the two
+  trajectories the FBI described, the local officer's shot (dashed: whether it hit is disputed) and the
+  counter-sniper's. No line is drawn to the three men hit in the bleachers, because which round hit whom is not
+  documented.
+- **Views** (5, again for the next): Trump's from the podium, each counter-sniper team's toward Crooks (the north
+  barn's is blocked by the tree the reports describe), the local officer's, the local snipers' windows, the
+  bleachers. **O** cycles places for the god's-eye camera. **Z** switches the rifle's red-dot and iron sights; which
+  he used is not documented.
+- Tab shows the paths with their sources and caveats, then the timeline.
+
 ## How it's built
+
+- `Tools/build_case_butler.py` builds `Content/Data/Butler/case.json` from `research/butler` (lidar, map, the positions
+  georeferenced from the reports' figures, the timed record) and prints its distances against the documented ones.
 
 - `Tools/build_case_jfk.py` turns the research data into `Content/Data/JFK/case.json`: fits the FBI survey (CE 884)
   to OpenStreetMap and USGS lidar, the motorcade timing, the oak canopy sized to the documented blocking, the

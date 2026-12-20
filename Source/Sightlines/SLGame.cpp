@@ -1104,14 +1104,15 @@ FString ASLHUD::Fit(const FString& In, float MaxW, float Scale)
 	float TW, TH;
 	Canvas->TextSize(Font, In, TW, TH, Scale * UI, Scale * UI);
 	if (TW <= MaxW) return In;
-	FString T = In;
-	while (T.Len() > 3)
+	// the longest beginning that fits, found by halving (long event texts made a char-by-char search cost whole frames)
+	int32 Lo = 3, Hi = In.Len();
+	while (Hi - Lo > 1)
 	{
-		T.LeftChopInline(1);
-		Canvas->TextSize(Font, T + TEXT("..."), TW, TH, Scale * UI, Scale * UI);
-		if (TW <= MaxW) break;
+		const int32 Mid = (Lo + Hi) / 2;
+		Canvas->TextSize(Font, In.Left(Mid) + TEXT("..."), TW, TH, Scale * UI, Scale * UI);
+		if (TW <= MaxW) Lo = Mid; else Hi = Mid;
 	}
-	return T.TrimEnd() + TEXT("...");
+	return In.Left(Lo).TrimEnd() + TEXT("...");
 }
 
 void ASLHUD::DrawNotes(ASLPlayerController* PC, ASLScene* S)
@@ -1145,7 +1146,7 @@ void ASLHUD::DrawNotes(ASLPlayerController* PC, ASLScene* S)
 		{
 			const FSLScenario& Sc = C.Scenarios[S->Scenario];
 			const TArray<int32> Ids = S->ActiveBullets();
-			L.Add({FString::Printf(TEXT("%s: %d shots  [%s]"), *Sc.Name, Ids.Num(), *Sc.Src), FLinearColor(1.f, 0.55f, 0.45f)});
+			L.Add({(C.bStage ? FString::Printf(TEXT("%s: %d paths  [%s]"), *Sc.Name, Ids.Num(), *Sc.Src) : FString::Printf(TEXT("%s: %d shots  [%s]"), *Sc.Name, Ids.Num(), *Sc.Src)), FLinearColor(1.f, 0.55f, 0.45f)});
 			Wrap(Sc.Summary, TEXT("  "), FLinearColor(0.9f, 0.85f, 0.85f));
 			Wrap(C.bStage ? FString(TEXT("Solid red: the documented path. Dashed pink: possible, not established. Yellow dot: what happened there (L hides the words). "
 				"Each path is drawn where everyone was at the moment that bullet arrived."))
@@ -1400,10 +1401,14 @@ void ASLHUD::DrawHUD()
 	const FLinearColor VC = View == ESLView::Clear ? FLinearColor(0.4f, 1.f, 0.4f) : FLinearColor(1.f, 0.45f, 0.35f);
 	const FString VT = View == ESLView::Clear ? TEXT("CLEAR") : (View == ESLView::Foliage ? TEXT("BLOCKED by the ") + What :
 		(View == ESLView::OutOfWindow ? TEXT("outside the open part of the window") : (TEXT("BLOCKED by ") + What)));
+	// stage cases: the sight line only means something while the shooter is in position and the target is there
+	if (bStage && !(S->TargetPerson && S->TargetPerson->PresentAt(T) && T >= C.RifleShowT0 && T <= C.RifleShowT1))
+		Y = Line(FString::Printf(TEXT("Line of sight from the muzzle to %s's head: not shown (the shooter is not in position, or %s is not on stage)"), *C.TargetLabel, *C.TargetLabel), X, Y, FLinearColor(0.7f, 0.7f, 0.7f));
+	else
 	Y = Line((bStage ? FString::Printf(TEXT("Line of sight from the muzzle to %s's head: "), *C.TargetLabel) : FString(TEXT("Line of sight from the window to the President: "))) + VT, X, Y, VC);
 	const FString Sc = S->Scenario >= 0 && C.Scenarios.IsValidIndex(S->Scenario)
-		? FString::Printf(TEXT("%s, %d shots"), *C.Scenarios[S->Scenario].Name, S->ActiveBullets().Num()) : FString(TEXT("none"));
-	Y = Line(TEXT("Shots shown: ") + Sc + TEXT("   (V to change, Tab for details)"), X, Y, FLinearColor(1.f, 0.7f, 0.6f));
+		? (bStage ? FString::Printf(TEXT("%s, %d paths"), *C.Scenarios[S->Scenario].Name, S->ActiveBullets().Num()) : FString::Printf(TEXT("%s, %d shots"), *C.Scenarios[S->Scenario].Name, S->ActiveBullets().Num())) : FString(TEXT("none"));
+	Y = Line((bStage ? TEXT("Paths shown: ") : TEXT("Shots shown: ")) + Sc + TEXT("   (V to change, Tab for details)"), X, Y, FLinearColor(1.f, 0.7f, 0.6f));
 	Y = Line(PC->ViewName(), X, Y, FLinearColor(0.75f, 0.85f, 1.f));
 	if (PC->Cam == ESLCam::Shooter)
 		Y = Line(bStage ? C.ShooterHudNote : FString(TEXT("The rifle carried a 4x scope on a side mount; its iron sights were usable under it. Which one was used is not documented (Tab).")),
@@ -1430,7 +1435,7 @@ void ASLHUD::DrawHUD()
 	{
 		const FSLEventDef& E = C.Events[i];
 		if (!bStage) { if (E.Frame >= 0) Ticker(C.TAtFrame(E.Frame), FString::Printf(TEXT("Z%d  %s"), E.Frame, *E.Text), FLinearColor(1.f, 0.9f, 0.5f)); }
-		else if (C.EventTimed(E)) Ticker(C.EventT(E), Fit((E.Clock.IsEmpty() ? C.ClockAt(C.EventT(E)) : E.Clock) + TEXT("  ") + E.Text, 745.f * UI, 1.f), FLinearColor(1.f, 0.9f, 0.5f));
+		else if (C.EventTimed(E) && T - C.EventT(E) >= -0.05f && T - C.EventT(E) <= Win) Ticker(C.EventT(E), Fit((E.Clock.IsEmpty() ? C.ClockAt(C.EventT(E)) : E.Clock) + TEXT("  ") + E.Text, 745.f * UI, 1.f), FLinearColor(1.f, 0.9f, 0.5f));
 	}
 	if (S->Scenario >= 0 && S->bShowTrails)
 		for (const FSLDocShot& D : S->DocShots)
@@ -1584,7 +1589,7 @@ static FAutoConsoleCommandWithWorldAndArgs GSlOrbit(TEXT("sl.Orbit"), TEXT("sl.O
 		ASLPlayerController* PC = SLPC(W);
 		if (!PC) return;
 		PC->SetCam(ESLCam::Orbit);
-		PC->OrbitFocus = Args.Num() > 0 ? FMath::Clamp(FCString::Atoi(*Args[0]), 0, 4) : 0;
+		PC->OrbitFocus = Args.Num() > 0 ? FMath::Clamp(FCString::Atoi(*Args[0]), 0, PC->NumFocus() - 1) : 0;
 		const float Dist = Args.Num() > 1 ? FCString::Atof(*Args[1]) : 2600.f;
 		if (Args.Num() > 2) PC->FreeYaw = FCString::Atof(*Args[2]);
 		if (Args.Num() > 3) PC->FreePitch = FCString::Atof(*Args[3]);
