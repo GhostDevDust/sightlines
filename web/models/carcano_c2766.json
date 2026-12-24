@@ -1,0 +1,48 @@
+{
+ "name": "Mannlicher-Carcano M91/38 short rifle C2766 with 4x18 Ordnance Optics scope",
+ "frame": "cm; X forward along the bore, Y right, Z up; origin at the muzzle",
+ "overall_length_in": 40.2,
+ "stock_length_in": 34.8,
+ "keys": {
+  "muzzle": [
+   0,
+   0,
+   0
+  ],
+  "rear_notch": [
+   -45.878,
+   0.0,
+   1.7
+  ],
+  "front_tip": [
+   -2.864,
+   0.0,
+   1.65
+  ],
+  "eye_iron": [
+   -81.053,
+   0.0,
+   1.741
+  ],
+  "scope_axis_y": -2.0,
+  "scope_axis_z": 3.87,
+  "scope_objective_x": -46.984,
+  "scope_eyepiece_x": -74.42,
+  "eye_scope": [
+   -81.455,
+   -2.0,
+   3.87
+  ],
+  "scope_camera": [
+   -44.974,
+   -2.0,
+   3.87
+  ]
+ },
+ "sources": [
+  "National Archives photograph of CE 139 / FBI C14 (NAID 305134): side profile, part positions, colours",
+  "Warren Report ch. 4 (40.2 in overall, 34.8 in stock)",
+  "HSCA vol. 1 firearms panel (sights, mount)"
+ ],
+ "estimated": "widths seen from above, the scope's left offset, the bolt handle's outward angle, the sling path"
+}
